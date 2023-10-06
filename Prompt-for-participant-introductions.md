@@ -13,7 +13,9 @@
 Homework: Steven, David, Rob will complete these via email before sending on to participants.
 
 
-## Steven
+## Steven Clontz
+
+GitHub username: @StevenClontz
 
 - Brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
