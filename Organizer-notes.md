@@ -1,5 +1,7 @@
 ## Prompt for participant introductions
 
+(Original draft, updated with David F's feedback at https://github.com/aim-cyber-workshop-2023/.github/wiki/Participant-Information )
+
 - Brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
 
