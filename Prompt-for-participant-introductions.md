@@ -1,3 +1,5 @@
+## Prompt for participant introductions
+
 - Brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
 
@@ -13,7 +15,7 @@
 Homework: Steven, David, Rob will complete these via email before sending on to participants.
 
 
-## Steven Clontz
+### Steven Clontz
 
 GitHub username: [@StevenClontz](https://github.com/StevenClontz)
 
