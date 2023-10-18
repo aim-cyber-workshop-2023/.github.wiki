@@ -1,7 +1,7 @@
 - Monday Morning
-   - Rob/PreTeXt
-   - David/LMFDB
-   - Steven/Topology Atlas/science gateways
+   - David: LMFDB
+   - Steven: Topology Atlas/science gateways
+   - SageMath
 - Potential Monday Afternoon Workshops
    - Documents
    - Databases
@@ -11,7 +11,7 @@
    - Communications/forums
 
 - Tuesday Morning
-   - SageMath
+   - Rob: PreTeXt
    - Lean/mathlib
    - Math.Stackexchange/MathOverflow
 - Potential Tuesday Afternoon Workshops
