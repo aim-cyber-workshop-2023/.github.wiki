@@ -32,6 +32,26 @@ We should be building sociotechnical infrastructure based on open-licensed and o
 
 I think most folks who think about the sociotechnical infrastucture for doing mathematics work in isolation, or only on specific projects. I see things happening with https://us-rse.org/ and https://joss.theoj.org/ that try to elevate the role of research software engineering and open source research software, and I'd like the conversations and collaborations at our workshop ultimately support the mathematics community in engaging in these broader ecosystems, while also developing discipline-specific infrastructure for mathematics research software.
 
+## Oscar Levin
+
+GitHub username: [@OscarLevin](https://github.com/oscarlevin)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+I am the author of the open source undergraduate textbook [*Discrete Mathematics: an Open Introduction*](https://discrete.openmathbooks.org/dmoi3.html) and through that project have become heavily involved in supporting the PreTeXt project.  I'm the lead developer of the [PreTeXt-CLI](https://github.com/PreTeXtBook/pretext-cli) and VS Code PreTeXt extension [pretext-tools](https://github.com/oscarlevin/pretext-tools).  Both of these are intended to help mathematicians get started authoring in PreTeXt.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+This is an exciting time for the advancement of mathematics. I do not know where generative AI and proof assistants will take us, but even just with the increased availability of content, both for learning basic mathematics and for cutting edge research, there is a huge potential for giant leaps forward.  
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+We need more people involved in mathematics, especially people from diverse backgrounds who can bring in new ideas. Thus we must proved access to the entirety of mathematical knowledge to everyone, regardless of social status or physical limitations.  
+
+- What do you hope have happen at our workshop?
+
+My main focus continues to be the communication of mathematics, and I am committed to promoting PreTeXt as a means for making mathematics accessible.  My next big project is to ensure that PreTeXt can be used for authoring of research papers. I hope to make a good start on this, by at least identifying what work needs to be done, at this workshop.
+
 ## Florian Rabe
 
 GitHub username: [@florian-rabe](https://github.com/florian-rabe)
