@@ -32,6 +32,34 @@ We should be building sociotechnical infrastructure based on open-licensed and o
 
 I think most folks who think about the sociotechnical infrastucture for doing mathematics work in isolation, or only on specific projects. I see things happening with https://us-rse.org/ and https://joss.theoj.org/ that try to elevate the role of research software engineering and open source research software, and I'd like the conversations and collaborations at our workshop ultimately support the mathematics community in engaging in these broader ecosystems, while also developing discipline-specific infrastructure for mathematics research software.
 
+## Kiran Kedlaya
+
+GitHub username: [@kedlaya](https://github.com/kedlaya)
+
+- *Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.*
+
+  - I am a long-time [SageMath](sagemath.org/) user and developer.
+  - I am an associate editor of [LMFDB](lmfdb.org/) (L-Functions and Modular Forms Database). 
+  - I have authored several set of course notes in [PreTeXt](pretextbook.org/) and was on the advisory board of the [UTMOST](https://utmost.aimath.org/) project (succeeded by the [PROSE Consortium](https://prose.runestone.academy/)).
+  - I have been developing [a course on open-source mathematics software](https://github.com/kedlaya/math157) at UC San Diego.
+  - I administer several [Zulip](zulip.com) discussion servers for my own research group, some courses at my university, and the [Arizona Winter School](https://swc-math.github.io/aws/index.html).
+  - I am part of the [MathMeetings](https://mathmeetings.net/) project, which provides an arXiv-esque backend for posting conference announcements sorted by research area (see also my [front end for arithmetic geometry](https://mathweb.ucsd.edu/~kedlaya/cgi-bin/confs.cgi)).
+  
+- *What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?*
+
+  Many areas of mathematics have progressed past the point where it is feasible for a solitary mathematician in an attic to make meaningful contributions. Further developments will depend both on tools that make it easier for individuals to access accumulated prior knowledge *and* on tools that make it easier to collaborate and share knowledge among multiple active researchers.
+
+- *What do you feel is the value of open-source specifically in advancing mathematical knowledge?*
+
+  Much research in mathematics (including my own) depends on computations in computer algebra. These need to be verifiable in the same way as traditional mathematical arguments, but this requires inspecting the source code of the computer algebra system. (Formal proof verification may have a role to play here in rigorously confirming the behavior of a CAS.)
+
+- *What do you hope to have happen at our workshop?*
+
+   - I hope to learn about other tools that might be useful in my own work.
+   - I'm currently involved with high-level [AMS](ams.org/) governance, particularly in publications (and right now, the role of AI in same). If you think AMS needs to be playing a role in advancing open cyberinfrastructure, tell me more!
+   
+   Note for everyone: I'm only available Tuesday-Thursday.
+
 ## Oscar Levin
 
 GitHub username: [@OscarLevin](https://github.com/oscarlevin)
