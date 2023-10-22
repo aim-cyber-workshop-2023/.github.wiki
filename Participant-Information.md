@@ -108,3 +108,22 @@ This sentiment is shared widely among colleagues I've interacted with.
 
 I'm not sure yet as I only know a few of the participants.
 But in general I want to support global initiatives to standardize interfaces for mathematical software systems, including both the engineering aspects (protocols, formats, etc.) and the mathematical aspects (such as ontologies of mathematical concepts including types, notations, etc.).
+
+## Håvard Damm-Johnsen
+
+GitHub username: [@havarddj](https://github.com/havarddj)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+* I use the LMFDB heavily for some of my projects. It's great to have access to so much information in one place, and particularly to have such fine grained search available!
+* I have recently contributed a little to [FLINT](https://flintlib.org/), an open source library with low-level implementations of many number theoretic algorithms, as well as algebraic structures. As far as I know, this is used some places in SageMath and Nemo/Oscar.
+* I also use SageMath a fair bit, and have a few projects written in it on Github, but I have yet to contribute any code. 
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+Computations are ubiquitous in many areas of maths, and especially in my area, number theory, many (if not most!) of the most important results can be traced back to some manual or digital computation. In some ways, modern computers are to number theory what the microscope is to biology. We have also reached a point where a lot of time-consuming computations have already been made, and in order to not reinvent the wheel repeatedly, projects like the LMFDB are invaluable.  
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+I think a more appropriate question is, what are the issues of closed-source software? In my opinion, software supporting research should follow the same principles of openness and be subject to the same level of scrutiny, and perhaps peer review, as theoretical research. This is difficult when the source code is not generally available.
+ 
+- What do you hope have happen at our workshop?
+One question I would be interested in trying to address is that of aligning conventions: it seems to be a recurring problem in my area that when someone tries to cite a result, they have to spend an often inordinate amount of time matching up different conventions for various symbols. For example, this often happens in the Langlands programme when one tries to describe weights of automorphic forms: as [Bergdall and Hansen point out](https://arxiv.org/pdf/1710.05324.pdf), "It remains an open question how many notations and normalizations for Hilbert
+modular forms possibly exist". Is this something we can solve using current technology? For example, a proof assistant like Lean ought to be able to solve this, once enough mathematics is formalised.
