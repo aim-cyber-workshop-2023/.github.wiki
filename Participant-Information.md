@@ -10,7 +10,7 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
-- What do you hope have happen at our workshop?
+- What do you hope to have happen at our workshop?
 
 ## Steven Clontz
 
@@ -28,7 +28,7 @@ Math is wonderful for engaging broad audiences in scholarship, as it doesn't req
 
 We should be building sociotechnical infrastructure based on open-licensed and open-source software that ensures that everyone has the ability to contribute and engage with mathematics, and maximizes the community's ability to collaborate and broaden our impact.
 
-- What do you hope have happen at our workshop?
+- What do you hope to have happen at our workshop?
 
 I think most folks who think about the sociotechnical infrastucture for doing mathematics work in isolation, or only on specific projects. I see things happening with https://us-rse.org/ and https://joss.theoj.org/ that try to elevate the role of research software engineering and open source research software, and I'd like the conversations and collaborations at our workshop ultimately support the mathematics community in engaging in these broader ecosystems, while also developing discipline-specific infrastructure for mathematics research software.
 
@@ -104,7 +104,7 @@ But the design, deployment, integration, and maintenance of such infrastructure 
 Open source technology is vital for the development of mathematical research and teaching.
 This sentiment is shared widely among colleagues I've interacted with.
 
-- What do you hope have happen at our workshop?
+- What do you hope to have happen at our workshop?
 
 I'm not sure yet as I only know a few of the participants.
 But in general I want to support global initiatives to standardize interfaces for mathematical software systems, including both the engineering aspects (protocols, formats, etc.) and the mathematical aspects (such as ontologies of mathematical concepts including types, notations, etc.).
@@ -126,7 +126,7 @@ Computations are ubiquitous in many areas of maths, and especially in my area, n
 
 I think a more appropriate question is, what are the issues of closed-source software? In my opinion, software supporting research should follow the same principles of openness and be subject to the same level of scrutiny, and perhaps peer review, as theoretical research. This is difficult when the source code is not generally available.
  
-- What do you hope have happen at our workshop?
+- What do you hope to have happen at our workshop?
 
 One question I would be interested in trying to address is that of aligning conventions: it seems to be a recurring problem in my area that when someone tries to cite a result, they have to spend an often inordinate amount of time matching up different conventions for various symbols. For example, this often happens in the Langlands programme when one tries to describe weights of automorphic forms: as [Bergdall and Hansen point out](https://arxiv.org/pdf/1710.05324.pdf), "It remains an open question how many notations and normalizations for Hilbert
 modular forms possibly exist". Is this something we can solve using current technology? For example, a proof assistant like Lean ought to be able to solve this, once enough mathematics is formalised.
