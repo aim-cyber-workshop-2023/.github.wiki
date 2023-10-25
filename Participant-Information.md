@@ -12,6 +12,26 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 - What do you hope to have happen at our workshop?
 
+## Christelle Vincent
+
+GitHub username: [@christellevincent](https://github.com/christellevincent)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+I have developed code for SageMath and a database for the LMFDB, as well as organized or participated in Sage Days.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Cyberinfrastructure is an important opportunity to make mathematics more inclusive and accessible. Scholars of the global south often only have remote access to events and resources in North America and Europe; students at smaller universities might not have local access to specialist knowledge; etc. In addition, cyberinfrastructure can allow mathematicians to pool knowledge and resources to hasten mathematical development and communications.
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+Again, open-source is critical for inclusion and accessibility. A Magma license, for example, is prohibitively expensive for students or faculty without access to research funds (outside of the United States at least). In addition, I am personally uncomfortable with using closed-source software for research, as it is much harder to ensure that the code does what it claims to do.
+
+- What do you hope to have happen at our workshop?
+
+I hope that significant thought and care will be given to how we can ensure that open-source _development_ is accessible to all. Currently, the community heavily skews male and white. This reflects, I believe, opportunities that students have to develop coding skills in high school and at the undergraduate levels. To compensate for this and bring equity to the field, we must be ready to explicitly train mathematicians of all backgrounds in basic programming, and give them plenty of opportunities to join us. I was extremely lucky to be welcomed into the LMFDB community, several senior people spent several workshops over years helping me figure out Github and the development process so that I could contribute positively. I am not sure exactly how to do this; we have had some success at Sage Days 87 when Mckenzie West led parallel sessions for beginners and made herself available as a point person to help. Unfortunately this affected her ability to participate in the workshop, so we need solutions that are also equitable in how they distribute the burden of welcoming newcomers.
+
 ## Steven Clontz
 
 GitHub username: [@StevenClontz](https://github.com/StevenClontz)
