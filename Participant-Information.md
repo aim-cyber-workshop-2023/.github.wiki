@@ -244,3 +244,26 @@ Although "open source" often first makes us think of its literal definition (any
 - What do you hope to have happen at our workshop?
 
 Selfishly, I hope that I learn some things that directly benefit my own current projects, and maybe even get some like-minded folks interested in those projects.  Slightly less selfishly, it would be great to have some conversations that ideate new and exciting projects with interested peers.  And more altruistically, I hope the goals of the workshop are achieved---that everyone comes away with new understanding and ideas about how cyberinfrastructure for mathematics should be advanced and is eager to be part of making that happen.
+
+
+## Jim Fowler
+
+GitHub username: [@kisonecat](https://github.com/kisonecat)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+At Ohio State, I'm using Lean to teach [an undergraduate course](https://github.com/math4345).  I'm involved with edtech projects for math like [Ximera](https://ximera.osu.edu/) and [Doenet](https://www.doenet.org/), the latter of which is now part of [PROSE](https://prose.runestone.academy/).
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Technology facilitates public outreach, collaboration between researchers, discoverability of existing results and ideas, computational experiments that can lead to conjectures or counterexamples. Formalizing some piece of mathematics requires thinking through the API; discovering the "best interface" is generating a kind of knowledge.
+
+And I'm hopeful that tech can bring more people into math!
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+The goal of mathematics is understanding, and I can't understand code I can't see.  Readers of papers deserve to be able to "play along at home" and that means the tools used should be available.
+
+- What do you hope to have happen at our workshop?
+
+I'd like to understand how to connect "traditional" repositories (textbooks, wikis, databases like [π-base](https://topology.pi-base.org/)) to formalized repositories like [mathlib](https://github.com/leanprover-community/mathlib4).  If papers are expected to include machine-checkable proofs, how exactly will that work?  Should the arXiv be hosting Lean artifacts associated with a preprint?
