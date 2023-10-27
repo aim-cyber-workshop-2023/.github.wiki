@@ -182,3 +182,23 @@ I think a more appropriate question is, what are the issues of closed-source sof
 
 One question I would be interested in trying to address is that of aligning conventions: it seems to be a recurring problem in my area that when someone tries to cite a result, they have to spend an often inordinate amount of time matching up different conventions for various symbols. For example, this often happens in the Langlands programme when one tries to describe weights of automorphic forms: as [Bergdall and Hansen point out](https://arxiv.org/pdf/1710.05324.pdf), "It remains an open question how many notations and normalizations for Hilbert
 modular forms possibly exist". Is this something we can solve using current technology? For example, a proof assistant like Lean ought to be able to solve this, once enough mathematics is formalised.
+
+## Robert Y. Lewis
+
+GitHub username: [@robertylewis](https://github.com/robertylewis)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+I have been heavily involved in the community around the Lean proof assistant's mathematical library [mathlib](https://github.com/leanprover-community/mathlib4) for about as long as it's existed. I'm a member of the community admin team and a mathlib maintainer, focusing on tactics and automation for proofs. At various points I've worked on CI, infrastructure, documentation, and community organization.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Proof assistants are a way of the future for mathematical communication. It's been fascinating to see the Lean community grow over the years and adopt language and terminology from software development. As a way of producing and disseminating knowledge for researchers and students alike, I think we're still barely scratching the surface of what proof assistants can offer.
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+From the proof assistant perspective, closed source software (or libraries) is pretty much a non-starter. More broadly, mathematics of all kinds involves trusting the provenance of information, which is hard to do with closed source software. Openness in many ways -- public conversation, decision making, history -- has been a core part of the Lean community and I strongly believe it wouldn't have worked without this.
+
+- What do you hope to have happen at our workshop?
+
+I would love to learn about how different communities have approached the problem of getting academic credit for their work. Do you have your own venues, or do you publish in general mathematics journals? How do you fund and hire for infrastructure development? Are there permanent non-academic positions in your communities, and if so, how are these structured? 
