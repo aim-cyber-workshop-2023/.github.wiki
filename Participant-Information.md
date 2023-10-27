@@ -1,5 +1,37 @@
 We look forward to working with everyone at the workshop! To help everyone get to know each other, please use your GitHub account to edit this Wiki page to let us know a bit about yourself.
 
+Participant list:
+
+* Robert Beezer   <[beezer@pugetsound.edu](mailto:beezer@pugetsound.edu)>
+* Katja Bercic    <[Katja.Bercic@fmf.uni-lj.si](mailto:Katja.Bercic@fmf.uni-lj.si)>
+* Nathan Carter   <[ncarter@bentley.edu](mailto:ncarter@bentley.edu)>
+* Amit Chourasia  <[amit@sdsc.edu](mailto:amit@sdsc.edu)>
+* Steven Clontz   <[steven.clontz@gmail.com](mailto:steven.clontz@gmail.com)>
+* Edgar Costa     <[edgarc@mit.edu](mailto:edgarc@mit.edu)>
+* James Dabbs     <[james.dabbs@gmail.com](mailto:james.dabbs@gmail.com)>
+* Havard Damm-Johnsen     <[havard.damm-johnsen@maths.ox.ac.uk](mailto:havard.damm-johnsen@maths.ox.ac.uk)>
+* Tom Edgar       <[edgartj@plu.edu](mailto:edgartj@plu.edu)>
+* Jim Fowler      <[fowler.291@osu.edu](mailto:fowler.291@osu.edu)>
+* Eddie Fuller    <[efuller@fiu.edu](mailto:efuller@fiu.edu)>
+* Deyan Ginev     <[dginev@kwarc.info](mailto:dginev@kwarc.info)>
+* Benjamin Hutz   <[benjamin.hutz@slu.edu](mailto:benjamin.hutz@slu.edu)>
+* Kiran Kedlaya   <[kedlaya@ucsd.edu](mailto:kedlaya@ucsd.edu)>
+* Oscar Levin     <[oscar.levin@unco.edu](mailto:oscar.levin@unco.edu)>
+* Robert Lewis    <[robert_lewis@brown.edu](mailto:robert_lewis@brown.edu)>
+* David Lowry-Duda        <[david@lowryduda.com](mailto:david@lowryduda.com)>
+* Melissa Lynn    <[lynn0032@gmail.com](mailto:lynn0032@gmail.com)>
+* Ken Monks       <[monks@scranton.edu](mailto:monks@scranton.edu)>
+* Scott Morrison  <[scott.morrison@gmail.com](mailto:scott.morrison@gmail.com)>
+* Wode Ni         <[woden@cs.cmu.edu](mailto:woden@cs.cmu.edu)>
+* Florian Rabe    <[florian.rabe@gmail.com](mailto:florian.rabe@gmail.com)>
+* David Roe       <[roed@mit.edu](mailto:roed@mit.edu)>
+* Sam Schiavone   <[sschiavo@mit.edu](mailto:sschiavo@mit.edu)>
+* Brandon Sisler  <[bms2224@jagmail.southalabama.edu](mailto:bms2224@jagmail.southalabama.edu)>
+* Emma Smith Zbarsky      <[smithzbarskye@gmail.com](mailto:smithzbarskye@gmail.com)>
+* Adam Towsley    <[adtsma@rit.edu](mailto:adtsma@rit.edu)>
+* Christelle Vincent      <[christelle.vincent@uvm.edu](mailto:christelle.vincent@uvm.edu)>
+* Lynne Yengulalp         <[yengull@wfu.edu](mailto:yengull@wfu.edu)>
+
 ## Your Name Here (Template)
 
 GitHub username: [@YourUserName](https://github.com/YourUserName)
