@@ -202,3 +202,25 @@ From the proof assistant perspective, closed source software (or libraries) is p
 - What do you hope to have happen at our workshop?
 
 I would love to learn about how different communities have approached the problem of getting academic credit for their work. Do you have your own venues, or do you publish in general mathematics journals? How do you fund and hire for infrastructure development? Are there permanent non-academic positions in your communities, and if so, how are these structured? 
+
+## Ken Monks
+
+GitHub username: [@kenmonks](https://github.com/kenmonks)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+Most of my engagement has been in developing _Lurch: a word processer for checking mathematical proofs_ (joint with Nathan Carter). The goal of the project is to create a client side web application that can check proofs written using standard mathematical notation and conventions (one might humorously say that if Gentzen strove to create natural deduction, then we are striving to create super-natural deduction). I also develop and maintain custom server side software used for mathematics instruction and assessment at my university. 
+
+I have used both software projects in the classroom for the past twenty years. As the director of [_Prove it! Math Academy_](https://proveitmath.org) (a residential summer program for high school math enthusiasts) and coach (with Don Davis) of the [Lehigh Valley ARML](https://www.lehigh.edu/~dmd1/arml.html) team, much of my engagement with cyberinfrastructure involves providing online resources for the training of young aspiring mathematicians.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+In addition to all of the obvious ways that it enhances computational and collaborative research, and the disemmination and searching of results, it also allows us to provide useful resources for the training and education of the next generation of mathematicians in a way that can reach a larger audience.  
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+Having open source resources, especially those that run entirely in a web browser, drastically reduces the financial and hardware barriers for adoption of those resources, and allows instructors and researchers to customize software and add features to meet their own needs.
+
+- What do you hope have happen at our workshop
+
+Many open source projects thrive when they develop a community of contributors and users that are passionate about the project, and a workshop such as this one can facilitate forming such a community.  There are several open source projects for the disemmination, exposition, and creation of mathematical content that are closely related to what we are trying to accomplish with _Lurch_ and _Prove it!_ (e.g. [AsciiMath](http://asciimath.org), [Space Math](https://aimath.org/~farmer/spacemath), [PreTeXt](https://pretextbook.org), [Lean](https://lean-lang.org)) and this seems to be the right workshop for these and related topics.
