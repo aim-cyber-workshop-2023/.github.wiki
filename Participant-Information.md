@@ -1,6 +1,6 @@
 We look forward to working with everyone at the workshop! To help everyone get to know each other, please use your GitHub account to edit this Wiki page to let us know a bit about yourself.
 
-Participant list:
+Registered participant list:
 
 * Robert Beezer   <[beezer@pugetsound.edu](mailto:beezer@pugetsound.edu)>
 * Katja Bercic    <[Katja.Bercic@fmf.uni-lj.si](mailto:Katja.Bercic@fmf.uni-lj.si)>
