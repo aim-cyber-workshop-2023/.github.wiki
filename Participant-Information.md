@@ -94,12 +94,12 @@ GitHub username: [@kedlaya](https://github.com/kedlaya)
   - I am an associate editor of [LMFDB](lmfdb.org/) (L-Functions and Modular Forms Database). 
   - I have authored several set of course notes in [PreTeXt](pretextbook.org/) and was on the advisory board of the [UTMOST](https://utmost.aimath.org/) project (succeeded by the [PROSE Consortium](https://prose.runestone.academy/)).
   - I have been developing [a course on open-source mathematics software](https://github.com/kedlaya/math157) at UC San Diego.
-  - I administer several [Zulip](zulip.com) discussion servers for my own research group, some courses at my university, and the [Arizona Winter School](https://swc-math.github.io/aws/index.html).
+  - I administer several [Zulip](zulip.com) discussion servers for my own research group, some courses at my university, and the [Arizona Winter School](https://swc-math.github.io/aws/index.html). I was also part of the setup team for the Zulip for the pandemic-era virtual conference [ANTS-XIV](https://www.math.auckland.ac.nz/~sgal018/ANTS/) with over 600 participants.
   - I am part of the [MathMeetings](https://mathmeetings.net/) project, which provides an arXiv-esque backend for posting conference announcements sorted by research area (see also my [front end for arithmetic geometry](https://mathweb.ucsd.edu/~kedlaya/cgi-bin/confs.cgi)).
   
 - *What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?*
 
-  Many areas of mathematics have progressed past the point where it is feasible for a solitary mathematician in an attic to make meaningful contributions. Further developments will depend both on tools that make it easier for individuals to access accumulated prior knowledge *and* on tools that make it easier to collaborate and share knowledge among multiple active researchers.
+  Many areas of mathematics have progressed past the point where it is generally feasible for a [solitary mathematician in an attic](https://en.wikipedia.org/wiki/Andrew_Wiles) to make meaningful contributions. Further developments will depend both on tools that make it easier for individuals to access accumulated prior knowledge *and* on tools that make it easier to collaborate and share knowledge among multiple active researchers.
 
 - *What do you feel is the value of open-source specifically in advancing mathematical knowledge?*
 
@@ -109,6 +109,7 @@ GitHub username: [@kedlaya](https://github.com/kedlaya)
 
    - I hope to learn about other tools that might be useful in my own work.
    - I'm currently involved with high-level [AMS](ams.org/) governance, particularly in publications (and right now, the role of AI in same). If you think AMS needs to be playing a role in advancing open cyberinfrastructure, tell me more!
+   - +1 to what @christellevincent said.
    
    Note for everyone: I'm only available Tuesday-Thursday.
 
