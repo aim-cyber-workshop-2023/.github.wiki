@@ -267,3 +267,24 @@ The goal of mathematics is understanding, and I can't understand code I can't se
 - What do you hope to have happen at our workshop?
 
 I'd like to understand how to connect "traditional" repositories (textbooks, wikis, databases like [π-base](https://topology.pi-base.org/)) to formalized repositories like [mathlib](https://github.com/leanprover-community/mathlib4).  If papers are expected to include machine-checkable proofs, how exactly will that work?  Should the arXiv be hosting Lean artifacts associated with a preprint?
+
+## Brandon Sisler
+
+GitHub username: [@brandon-sisler](https://github.com/brandon-sisler)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+My interest is in formal theorem provers and implementing them into courses and professional research. At the moment the most popular theorem prover is Lean4, and is the most well-suited towards being used by mathematicians now, due to its large library. I hope that as people engage with it more, they will improve their own mathematics, as well as connect many areas together while the necessary abstraction is created. Recently I and a team of other graduate students proved the homotopy lifting property in Lean4, I have also transferred the natural numbers game (invented by Kevin Buzzard for Lean3) into Coq, and written some notes on how to begin proving things in Coq. 
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Cyberinfrastructure should be used to ensure the correctness of modern mathematical literature and relieve the burden of mathematical peers who must make difficult (and sometimes fallacious, though that is no fault of their own) decisions on what level of rigor can be reasonably asked for while screening a paper. It also serves to free authors from the continual struggle of balancing a paper with strict formalism at the expense of the reader. Theorem provers allow for an exact argument to be structured below, and give the author an opportunity to engage in less rigorous arguments which enable to reader to understand what is happening formally. 
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+Open-source knowledge is vital in spurring innovation, and in developing new tools. Creating a barrier to knowledge is both inequitable, but also unsustainable. Without the free exchange of ideas, we will be forced to reinvent the wheel for the millionth time over just to make slivers of progress.
+
+- What do you hope to have happen at our workshop?
+
+I would like to meet a lot of people who are interested in learning about theorem provers and find even more who are interested in teaching me more about them! Specifically, I would like to help people familiarize themselves with Lean4 or Coq (although I am a little rusty there), but would more than love to have someone help me work with Agda (which admittedly I have found difficult). In short, I want to find people who want to formalize mathematics and make connections!
+
