@@ -1,14 +1,5 @@
 We look forward to working with everyone at the workshop! To help everyone get to know each other, please use your GitHub account to edit this Wiki page to let us know a bit about yourself.
 
-* Wode Ni         <[woden@cs.cmu.edu](mailto:woden@cs.cmu.edu)>
-* Florian Rabe    <[florian.rabe@gmail.com](mailto:florian.rabe@gmail.com)>
-* David Roe       <[roed@mit.edu](mailto:roed@mit.edu)>
-* Sam Schiavone   <[sschiavo@mit.edu](mailto:sschiavo@mit.edu)>
-* Brandon Sisler  <[bms2224@jagmail.southalabama.edu](mailto:bms2224@jagmail.southalabama.edu)>
-* Emma Smith Zbarsky      <[smithzbarskye@gmail.com](mailto:smithzbarskye@gmail.com)>
-* Adam Towsley    <[adtsma@rit.edu](mailto:adtsma@rit.edu)>
-* Christelle Vincent      <[christelle.vincent@uvm.edu](mailto:christelle.vincent@uvm.edu)>
-* Lynne Yengulalp         <[yengull@wfu.edu](mailto:yengull@wfu.edu)>
 
 
 
@@ -456,27 +447,28 @@ Learn what everyone is doing! Learn about the immediate steps we can take to mak
 
 
 
-## Christelle Vincent
 
-GitHub username: [@christellevincent](https://github.com/christellevincent)
+## Wode Ni
+
+Email: <woden@cs.cmu.edu>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
-I have developed code for SageMath and a database for the LMFDB, as well as organized or participated in Sage Days.
-
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-
-Cyberinfrastructure is an important opportunity to make mathematics more inclusive and accessible. Scholars of the global south often only have remote access to events and resources in North America and Europe; students at smaller universities might not have local access to specialist knowledge; etc. In addition, cyberinfrastructure can allow mathematicians to pool knowledge and resources to hasten mathematical development and communications.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
-Again, open-source is critical for inclusion and accessibility. A Magma license, for example, is prohibitively expensive for students or faculty without access to research funds (outside of the United States at least). In addition, I am personally uncomfortable with using closed-source software for research, as it is much harder to ensure that the code does what it claims to do.
-
 - What do you hope to have happen at our workshop?
 
-I hope that significant thought and care will be given to how we can ensure that open-source _development_ is accessible to all. Currently, the community heavily skews male and white. This reflects, I believe, opportunities that students have to develop coding skills in high school and at the undergraduate levels. To compensate for this and bring equity to the field, we must be ready to explicitly train mathematicians of all backgrounds in basic programming, and give them plenty of opportunities to join us. I was extremely lucky to be welcomed into the LMFDB community, several senior people spent several workshops over years helping me figure out Github and the development process so that I could contribute positively. I am not sure exactly how to do this; we have had some success at Sage Days 87 when Mckenzie West led parallel sessions for beginners and made herself available as a point person to help. Unfortunately this affected her ability to participate in the workshop, so we need solutions that are also equitable in how they distribute the burden of welcoming newcomers.
+
+
+
 
 ## Florian Rabe
+
+Email: <florian.rabe@gmail.com>
 
 GitHub username: [@florian-rabe](https://github.com/florian-rabe)
 
@@ -506,7 +498,44 @@ I'm not sure yet as I only know a few of the participants.
 But in general I want to support global initiatives to standardize interfaces for mathematical software systems, including both the engineering aspects (protocols, formats, etc.) and the mathematical aspects (such as ontologies of mathematical concepts including types, notations, etc.).
 
 
+
+
+## David Roe
+
+Email: <roed@mit.edu>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+
+## Sam Schiavone
+
+Email: <sschiavo@mit.edu>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+
+
+
+
 ## Brandon Sisler
+
+Email: <bms2224@jagmail.southalabama.edu>
 
 GitHub username: [@brandon-sisler](https://github.com/brandon-sisler)
 
@@ -525,3 +554,73 @@ Open-source knowledge is vital in spurring innovation, and in developing new too
 - What do you hope to have happen at our workshop?
 
 I would like to meet a lot of people who are interested in learning about theorem provers and find even more who are interested in teaching me more about them! Specifically, I would like to help people familiarize themselves with Lean4 or Coq (although I am a little rusty there), but would more than love to have someone help me work with Agda (which admittedly I have found difficult). In short, I want to find people who want to formalize mathematics and make connections!
+
+
+## Emma Smith Zbarsky 
+
+Email: <smithzbarskye@gmail.com>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+
+## Adam Towsley
+
+Email: <adtsma@rit.edu>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+
+
+
+## Christelle Vincent
+
+Email: <christelle.vincent@uvm.edu>
+
+GitHub username: [@christellevincent](https://github.com/christellevincent)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+I have developed code for SageMath and a database for the LMFDB, as well as organized or participated in Sage Days.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Cyberinfrastructure is an important opportunity to make mathematics more inclusive and accessible. Scholars of the global south often only have remote access to events and resources in North America and Europe; students at smaller universities might not have local access to specialist knowledge; etc. In addition, cyberinfrastructure can allow mathematicians to pool knowledge and resources to hasten mathematical development and communications.
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+Again, open-source is critical for inclusion and accessibility. A Magma license, for example, is prohibitively expensive for students or faculty without access to research funds (outside of the United States at least). In addition, I am personally uncomfortable with using closed-source software for research, as it is much harder to ensure that the code does what it claims to do.
+
+- What do you hope to have happen at our workshop?
+
+I hope that significant thought and care will be given to how we can ensure that open-source _development_ is accessible to all. Currently, the community heavily skews male and white. This reflects, I believe, opportunities that students have to develop coding skills in high school and at the undergraduate levels. To compensate for this and bring equity to the field, we must be ready to explicitly train mathematicians of all backgrounds in basic programming, and give them plenty of opportunities to join us. I was extremely lucky to be welcomed into the LMFDB community, several senior people spent several workshops over years helping me figure out Github and the development process so that I could contribute positively. I am not sure exactly how to do this; we have had some success at Sage Days 87 when Mckenzie West led parallel sessions for beginners and made herself available as a point person to help. Unfortunately this affected her ability to participate in the workshop, so we need solutions that are also equitable in how they distribute the burden of welcoming newcomers.
+
+
+## Lynne Yengulalp
+
+Email: <yengull@wfu.edu>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
