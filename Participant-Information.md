@@ -1,10 +1,5 @@
 We look forward to working with everyone at the workshop! To help everyone get to know each other, please use your GitHub account to edit this Wiki page to let us know a bit about yourself.
 
-Registered participant list:
-
-* Robert Beezer   <[beezer@pugetsound.edu](mailto:beezer@pugetsound.edu)>
-* Katja Bercic    <[Katja.Bercic@fmf.uni-lj.si](mailto:Katja.Bercic@fmf.uni-lj.si)>
-* Nathan Carter   <[ncarter@bentley.edu](mailto:ncarter@bentley.edu)>
 * Amit Chourasia  <[amit@sdsc.edu](mailto:amit@sdsc.edu)>
 * Steven Clontz   <[steven.clontz@gmail.com](mailto:steven.clontz@gmail.com)>
 * Edgar Costa     <[edgarc@mit.edu](mailto:edgarc@mit.edu)>
@@ -32,7 +27,9 @@ Registered participant list:
 * Christelle Vincent      <[christelle.vincent@uvm.edu](mailto:christelle.vincent@uvm.edu)>
 * Lynne Yengulalp         <[yengull@wfu.edu](mailto:yengull@wfu.edu)>
 
-## Your Name Here (Template)
+## Robert Beezer
+
+Email: <beezer@pugetsound.edu>
 
 GitHub username: [@YourUserName](https://github.com/YourUserName)
 
@@ -43,6 +40,42 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
 - What do you hope to have happen at our workshop?
+
+## Katja Bercic
+
+Email: <Katja.Bercic@fmf.uni-lj.si>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+## Nathan Carter
+
+Email: <ncarter@bentley.edu>
+
+GitHub username: [@nathancarter](https://github.com/nathancarter)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+Just about every project I do as a mathematician ends up at least partly on GitHub.  This might be an entire software application (such as [Group Explorer](https://nathancarter.github.io/group-explorer), co-authored with Ray Ellis) or course notes for my data science students, or a set of web resources for a book (such as [this one](https://nathancarter.github.io/mocg)) or a contribution to another project (such as WeBWorK problems or GAP packages).  I'm currently working with Ken Monks (see his profile above) on a major overhaul to our proof-checking software for students, _Lurch_ (old version [here](https://sourceforge.net/projects/lurch/)).
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+It has so many roles.  The web now puts so much more technical information within easy reach of a large portion of humanity, and tools for better search, articulation, and use of that information are being built all the time.  Computation has never been easier to obtain; even very complex computations can be run for free in the cloud, and can even be initiated from the phone in your pocket.  And if the mathematics you're doing is applied, data has never been easier to obtain (though it's often a mess).  One of the main challenges right now is that the hottest new tools are LLMs, which are sometimes brilliant and sometimes dead wrong.  My Google News feed regularly shows me ways that mathematicians and computer scientists are trying to make LLMs better for mathematics.
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+Although "open source" often first makes us think of its literal definition (anyone can get the source code) I think that one of the _consequences_ of that definition may be more important for advancing mathematical knowledge:  Anyone can _add to_ that source code.  Thus a community of engaged developers can advance the capabilities of an open source tool (be it a mathematical one not) much more quickly and comprehensively than most teams of developers at a commercial developer can do with closed-source products.
+
+- What do you hope to have happen at our workshop?
+
+Selfishly, I hope that I learn some things that directly benefit my own current projects, and maybe even get some like-minded folks interested in those projects.  Slightly less selfishly, it would be great to have some conversations that ideate new and exciting projects with interested peers.  And more altruistically, I hope the goals of the workshop are achieved---that everyone comes away with new understanding and ideas about how cyberinfrastructure for mathematics should be advanced and is eager to be part of making that happen.
 
 ## Christelle Vincent
 
@@ -225,26 +258,6 @@ Having open source resources, especially those that run entirely in a web browse
 - What do you hope have happen at our workshop
 
 Many open source projects thrive when they develop a community of contributors and users that are passionate about the project, and a workshop such as this one can facilitate forming such a community.  There are several open source projects for the dissemination, exposition, and creation of mathematical content that are closely related to what we are trying to accomplish with _Lurch_ and _Prove it!_ (e.g. [AsciiMath](http://asciimath.org), [Space Math](https://aimath.org/~farmer/spacemath), [PreTeXt](https://pretextbook.org), [Lean](https://lean-lang.org)) and this seems to be the right workshop for these and related topics.
-
-## Nathan Carter
-
-GitHub username: [@nathancarter](https://github.com/nathancarter)
-
-- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
-
-Just about every project I do as a mathematician ends up at least partly on GitHub.  This might be an entire software application (such as [Group Explorer](https://nathancarter.github.io/group-explorer), co-authored with Ray Ellis) or course notes for my data science students, or a set of web resources for a book (such as [this one](https://nathancarter.github.io/mocg)) or a contribution to another project (such as WeBWorK problems or GAP packages).  I'm currently working with Ken Monks (see his profile above) on a major overhaul to our proof-checking software for students, _Lurch_ (old version [here](https://sourceforge.net/projects/lurch/)).
-
-- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-
-It has so many roles.  The web now puts so much more technical information within easy reach of a large portion of humanity, and tools for better search, articulation, and use of that information are being built all the time.  Computation has never been easier to obtain; even very complex computations can be run for free in the cloud, and can even be initiated from the phone in your pocket.  And if the mathematics you're doing is applied, data has never been easier to obtain (though it's often a mess).  One of the main challenges right now is that the hottest new tools are LLMs, which are sometimes brilliant and sometimes dead wrong.  My Google News feed regularly shows me ways that mathematicians and computer scientists are trying to make LLMs better for mathematics.
-
-- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
-
-Although "open source" often first makes us think of its literal definition (anyone can get the source code) I think that one of the _consequences_ of that definition may be more important for advancing mathematical knowledge:  Anyone can _add to_ that source code.  Thus a community of engaged developers can advance the capabilities of an open source tool (be it a mathematical one not) much more quickly and comprehensively than most teams of developers at a commercial developer can do with closed-source products.
-
-- What do you hope to have happen at our workshop?
-
-Selfishly, I hope that I learn some things that directly benefit my own current projects, and maybe even get some like-minded folks interested in those projects.  Slightly less selfishly, it would be great to have some conversations that ideate new and exciting projects with interested peers.  And more altruistically, I hope the goals of the workshop are achieved---that everyone comes away with new understanding and ideas about how cyberinfrastructure for mathematics should be advanced and is eager to be part of making that happen.
 
 
 ## Jim Fowler
