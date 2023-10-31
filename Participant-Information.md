@@ -178,18 +178,23 @@ modular forms possibly exist". Is this something we can solve using current tech
 
 Email: <edgartj@plu.edu>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@Tom-Edgar](https://github.com/Tom-Edgar)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I have been an associate editor on OEIS for a number of years (less active nowadays), and I have utilized a number of open-source textbooks and software quite often. In particular, I use Sagemath in my courses and research, I teach with textbooks from Judson and Levin (and others), and I have recently taught myself to use Manim to create animations for my courses and connected to my scholarship. I have also been the editor of Math Horizons over the past 4 years and have thought a lot about ways in which mathematicians can write about and share their research with broader audiences (and some of the technological problems that may arise).
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Much of the research I have done is connected to the OEIS, and the tool has been invaluable for finding articles, for making conjectures, and for finding new problems. Coupling the database with Sagemath has allowed me to actually verify conjectures, work with students in a way that is economically viable, and to use experimental results to produce valid arguments. Finally, my recent use of Manim has helped me improve the ways in which I communicate mathematics with others. In short, I wouldn't be able to do any mathematical research without currently available cyberinfrastructure, and I suspect the same is true for others. It is not clear to me how mathematical knowledge continues to advance without continued investment in new cyberinfrastructure and improvement of current tools.  
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+To me the value comes from two facts: 1) anyone can use the open-source tools, opening up the possibility to get more people involved; and 2) communities can build upon previous work to create new tools in an effective way.
+
 - What do you hope to have happen at our workshop?
 
-
-
+I have used a lot of open-source cyberinfrastructure tools, but I have not much time to contribute to projects or think about other ways I can be an effective contributor. I also hope that I can learn how to get involved with ways to help with infrastructure related to writing about mathematics or presenting about mathematics research to a broader audience.
 
 
 ## Jim Fowler
