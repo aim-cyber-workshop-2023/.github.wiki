@@ -1,10 +1,5 @@
 We look forward to working with everyone at the workshop! To help everyone get to know each other, please use your GitHub account to edit this Wiki page to let us know a bit about yourself.
 
-* Amit Chourasia  <[amit@sdsc.edu](mailto:amit@sdsc.edu)>
-* Steven Clontz   <[steven.clontz@gmail.com](mailto:steven.clontz@gmail.com)>
-* Edgar Costa     <[edgarc@mit.edu](mailto:edgarc@mit.edu)>
-* James Dabbs     <[james.dabbs@gmail.com](mailto:james.dabbs@gmail.com)>
-* Havard Damm-Johnsen     <[havard.damm-johnsen@maths.ox.ac.uk](mailto:havard.damm-johnsen@maths.ox.ac.uk)>
 * Tom Edgar       <[edgartj@plu.edu](mailto:edgartj@plu.edu)>
 * Jim Fowler      <[fowler.291@osu.edu](mailto:fowler.291@osu.edu)>
 * Eddie Fuller    <[efuller@fiu.edu](mailto:efuller@fiu.edu)>
@@ -77,6 +72,94 @@ Although "open source" often first makes us think of its literal definition (any
 
 Selfishly, I hope that I learn some things that directly benefit my own current projects, and maybe even get some like-minded folks interested in those projects.  Slightly less selfishly, it would be great to have some conversations that ideate new and exciting projects with interested peers.  And more altruistically, I hope the goals of the workshop are achieved---that everyone comes away with new understanding and ideas about how cyberinfrastructure for mathematics should be advanced and is eager to be part of making that happen.
 
+## Amit Chourasia
+
+Email: <amit@sdsc.edu>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+## Steven Clontz
+
+Email: <steven.clontz@gmail.com>
+
+GitHub username: [@StevenClontz](https://github.com/StevenClontz)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+I'm a recently-active participant on Math.StackExchange and MathOverflow focusing on general topology questions. I'm a contributor to PreTeXt, primarily its authoring toolchains. I use SageMath, primarily to author CheckIt.clontz.org exercise banks. I'm a maintainer/editor of the topology.pi-base.org community database of topological counterexamples. I'm also working with researchers investigating a replacement for the http://at.yorku.ca/ Topology Atlas scientific gateway.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Math is wonderful for engaging broad audiences in scholarship, as it doesn't require a lab, or in many cases much more than pencil and paper. Nonetheless, computation is an increasingly vital element to mathematical research, as are internet-based tools for collaboration and communication.
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+We should be building sociotechnical infrastructure based on open-licensed and open-source software that ensures that everyone has the ability to contribute and engage with mathematics, and maximizes the community's ability to collaborate and broaden our impact.
+
+- What do you hope to have happen at our workshop?
+
+I think most folks who think about the sociotechnical infrastucture for doing mathematics work in isolation, or only on specific projects. I see things happening with https://us-rse.org/ and https://joss.theoj.org/ that try to elevate the role of research software engineering and open source research software, and I'd like the conversations and collaborations at our workshop ultimately support the mathematics community in engaging in these broader ecosystems, while also developing discipline-specific infrastructure for mathematics research software.
+
+## Edgar Costa
+
+Email: <edgarc@mit.edu>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+## James Dabbs
+
+Email: <james.dabbs@gmail.com>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+## Håvard Damm-Johnsen
+
+Email: <havard.damm-johnsen@maths.ox.ac.uk>
+
+GitHub username: [@havarddj](https://github.com/havarddj)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+   - I use the LMFDB heavily for some of my projects. It's great to have access to so much information in one place, and particularly to have such fine grained search available!
+   - I have recently contributed a little to [FLINT](https://flintlib.org/), an open source library with low-level implementations of many number theoretic algorithms, as well as algebraic structures. As far as I know, this is used some places in SageMath and Nemo/Oscar.
+   - I also use SageMath a fair bit, and have a few projects written in it on Github, but I have yet to contribute any code. 
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Computations are ubiquitous in many areas of maths, and especially in my area, number theory, many (if not most!) of the most important results can be traced back to some manual or digital computation. In some ways, modern computers are to number theory what the microscope is to biology. We have also reached a point where a lot of time-consuming computations have already been made, and in order to not reinvent the wheel repeatedly, projects like the LMFDB are invaluable.  
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+I think a more appropriate question is, what are the issues of closed-source software? In my opinion, software supporting research should follow the same principles of openness and be subject to the same level of scrutiny, and perhaps peer review, as theoretical research. This is difficult when the source code is not generally available.
+ 
+- What do you hope to have happen at our workshop?
+
+One question I would be interested in trying to address is that of aligning conventions: it seems to be a recurring problem in my area that when someone tries to cite a result, they have to spend an often inordinate amount of time matching up different conventions for various symbols. For example, this often happens in the Langlands programme when one tries to describe weights of automorphic forms: as [Bergdall and Hansen point out](https://arxiv.org/pdf/1710.05324.pdf), "It remains an open question how many notations and normalizations for Hilbert
+modular forms possibly exist". Is this something we can solve using current technology? For example, a proof assistant like Lean ought to be able to solve this, once enough mathematics is formalised.
+
 ## Christelle Vincent
 
 GitHub username: [@christellevincent](https://github.com/christellevincent)
@@ -96,26 +179,6 @@ Again, open-source is critical for inclusion and accessibility. A Magma license,
 - What do you hope to have happen at our workshop?
 
 I hope that significant thought and care will be given to how we can ensure that open-source _development_ is accessible to all. Currently, the community heavily skews male and white. This reflects, I believe, opportunities that students have to develop coding skills in high school and at the undergraduate levels. To compensate for this and bring equity to the field, we must be ready to explicitly train mathematicians of all backgrounds in basic programming, and give them plenty of opportunities to join us. I was extremely lucky to be welcomed into the LMFDB community, several senior people spent several workshops over years helping me figure out Github and the development process so that I could contribute positively. I am not sure exactly how to do this; we have had some success at Sage Days 87 when Mckenzie West led parallel sessions for beginners and made herself available as a point person to help. Unfortunately this affected her ability to participate in the workshop, so we need solutions that are also equitable in how they distribute the burden of welcoming newcomers.
-
-## Steven Clontz
-
-GitHub username: [@StevenClontz](https://github.com/StevenClontz)
-
-- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
-
-I'm a recently-active participant on Math.StackExchange and MathOverflow focusing on general topology questions. I'm a contributor to PreTeXt, primarily its authoring toolchains. I use SageMath, primarily to author CheckIt.clontz.org exercise banks. I'm a maintainer/editor of the topology.pi-base.org community database of topological counterexamples. I'm also working with researchers investigating a replacement for the http://at.yorku.ca/ Topology Atlas scientific gateway.
-
-- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-
-Math is wonderful for engaging broad audiences in scholarship, as it doesn't require a lab, or in many cases much more than pencil and paper. Nonetheless, computation is an increasingly vital element to mathematical research, as are internet-based tools for collaboration and communication.
-
-- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
-
-We should be building sociotechnical infrastructure based on open-licensed and open-source software that ensures that everyone has the ability to contribute and engage with mathematics, and maximizes the community's ability to collaborate and broaden our impact.
-
-- What do you hope to have happen at our workshop?
-
-I think most folks who think about the sociotechnical infrastucture for doing mathematics work in isolation, or only on specific projects. I see things happening with https://us-rse.org/ and https://joss.theoj.org/ that try to elevate the role of research software engineering and open source research software, and I'd like the conversations and collaborations at our workshop ultimately support the mathematics community in engaging in these broader ecosystems, while also developing discipline-specific infrastructure for mathematics research software.
 
 ## Kiran Kedlaya
 
@@ -194,28 +257,6 @@ This sentiment is shared widely among colleagues I've interacted with.
 
 I'm not sure yet as I only know a few of the participants.
 But in general I want to support global initiatives to standardize interfaces for mathematical software systems, including both the engineering aspects (protocols, formats, etc.) and the mathematical aspects (such as ontologies of mathematical concepts including types, notations, etc.).
-
-## Håvard Damm-Johnsen
-
-GitHub username: [@havarddj](https://github.com/havarddj)
-
-- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
-   - I use the LMFDB heavily for some of my projects. It's great to have access to so much information in one place, and particularly to have such fine grained search available!
-   - I have recently contributed a little to [FLINT](https://flintlib.org/), an open source library with low-level implementations of many number theoretic algorithms, as well as algebraic structures. As far as I know, this is used some places in SageMath and Nemo/Oscar.
-   - I also use SageMath a fair bit, and have a few projects written in it on Github, but I have yet to contribute any code. 
-
-- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-
-Computations are ubiquitous in many areas of maths, and especially in my area, number theory, many (if not most!) of the most important results can be traced back to some manual or digital computation. In some ways, modern computers are to number theory what the microscope is to biology. We have also reached a point where a lot of time-consuming computations have already been made, and in order to not reinvent the wheel repeatedly, projects like the LMFDB are invaluable.  
-
-- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
-
-I think a more appropriate question is, what are the issues of closed-source software? In my opinion, software supporting research should follow the same principles of openness and be subject to the same level of scrutiny, and perhaps peer review, as theoretical research. This is difficult when the source code is not generally available.
- 
-- What do you hope to have happen at our workshop?
-
-One question I would be interested in trying to address is that of aligning conventions: it seems to be a recurring problem in my area that when someone tries to cite a result, they have to spend an often inordinate amount of time matching up different conventions for various symbols. For example, this often happens in the Langlands programme when one tries to describe weights of automorphic forms: as [Bergdall and Hansen point out](https://arxiv.org/pdf/1710.05324.pdf), "It remains an open question how many notations and normalizations for Hilbert
-modular forms possibly exist". Is this something we can solve using current technology? For example, a proof assistant like Lean ought to be able to solve this, once enough mathematics is formalised.
 
 ## Robert Y. Lewis
 
