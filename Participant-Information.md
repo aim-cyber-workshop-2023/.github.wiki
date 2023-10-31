@@ -1,11 +1,5 @@
 We look forward to working with everyone at the workshop! To help everyone get to know each other, please use your GitHub account to edit this Wiki page to let us know a bit about yourself.
 
-* Oscar Levin     <[oscar.levin@unco.edu](mailto:oscar.levin@unco.edu)>
-* Robert Lewis    <[robert_lewis@brown.edu](mailto:robert_lewis@brown.edu)>
-* David Lowry-Duda        <[david@lowryduda.com](mailto:david@lowryduda.com)>
-* Melissa Lynn    <[lynn0032@gmail.com](mailto:lynn0032@gmail.com)>
-* Ken Monks       <[monks@scranton.edu](mailto:monks@scranton.edu)>
-* Scott Morrison  <[scott.morrison@gmail.com](mailto:scott.morrison@gmail.com)>
 * Wode Ni         <[woden@cs.cmu.edu](mailto:woden@cs.cmu.edu)>
 * Florian Rabe    <[florian.rabe@gmail.com](mailto:florian.rabe@gmail.com)>
 * David Roe       <[roed@mit.edu](mailto:roed@mit.edu)>
@@ -15,6 +9,9 @@ We look forward to working with everyone at the workshop! To help everyone get t
 * Adam Towsley    <[adtsma@rit.edu](mailto:adtsma@rit.edu)>
 * Christelle Vincent      <[christelle.vincent@uvm.edu](mailto:christelle.vincent@uvm.edu)>
 * Lynne Yengulalp         <[yengull@wfu.edu](mailto:yengull@wfu.edu)>
+
+
+
 
 ## Robert Beezer
 
@@ -30,6 +27,10 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 - What do you hope to have happen at our workshop?
 
+
+
+
+
 ## Katja Bercic
 
 Email: <Katja.Bercic@fmf.uni-lj.si>
@@ -43,6 +44,10 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
 - What do you hope to have happen at our workshop?
+
+
+
+
 
 ## Nathan Carter
 
@@ -66,6 +71,10 @@ Although "open source" often first makes us think of its literal definition (any
 
 Selfishly, I hope that I learn some things that directly benefit my own current projects, and maybe even get some like-minded folks interested in those projects.  Slightly less selfishly, it would be great to have some conversations that ideate new and exciting projects with interested peers.  And more altruistically, I hope the goals of the workshop are achieved---that everyone comes away with new understanding and ideas about how cyberinfrastructure for mathematics should be advanced and is eager to be part of making that happen.
 
+
+
+
+
 ## Amit Chourasia
 
 Email: <amit@sdsc.edu>
@@ -79,6 +88,10 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
 - What do you hope to have happen at our workshop?
+
+
+
+
 
 ## Steven Clontz
 
@@ -102,6 +115,10 @@ We should be building sociotechnical infrastructure based on open-licensed and o
 
 I think most folks who think about the sociotechnical infrastucture for doing mathematics work in isolation, or only on specific projects. I see things happening with https://us-rse.org/ and https://joss.theoj.org/ that try to elevate the role of research software engineering and open source research software, and I'd like the conversations and collaborations at our workshop ultimately support the mathematics community in engaging in these broader ecosystems, while also developing discipline-specific infrastructure for mathematics research software.
 
+
+
+
+
 ## Edgar Costa
 
 Email: <edgarc@mit.edu>
@@ -116,6 +133,10 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 - What do you hope to have happen at our workshop?
 
+
+
+
+
 ## James Dabbs
 
 Email: <james.dabbs@gmail.com>
@@ -129,6 +150,10 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
 - What do you hope to have happen at our workshop?
+
+
+
+
 
 ## Håvard Damm-Johnsen
 
@@ -154,6 +179,10 @@ I think a more appropriate question is, what are the issues of closed-source sof
 One question I would be interested in trying to address is that of aligning conventions: it seems to be a recurring problem in my area that when someone tries to cite a result, they have to spend an often inordinate amount of time matching up different conventions for various symbols. For example, this often happens in the Langlands programme when one tries to describe weights of automorphic forms: as [Bergdall and Hansen point out](https://arxiv.org/pdf/1710.05324.pdf), "It remains an open question how many notations and normalizations for Hilbert
 modular forms possibly exist". Is this something we can solve using current technology? For example, a proof assistant like Lean ought to be able to solve this, once enough mathematics is formalised.
 
+
+
+
+
 ## Tom Edgar
 
 Email: <edgartj@plu.edu>
@@ -167,6 +196,10 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
 - What do you hope to have happen at our workshop?
+
+
+
+
 
 ## Jim Fowler
 
@@ -206,6 +239,10 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 - What do you hope to have happen at our workshop?
 
+
+
+
+
 ## Deyan Ginev
 
 Email: <dginev@kwarc.info>
@@ -233,6 +270,10 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
 - What do you hope to have happen at our workshop?
+
+
+
+
 
 ## Kiran Kedlaya
 
@@ -265,6 +306,156 @@ GitHub username: [@kedlaya](https://github.com/kedlaya)
    
    Note for everyone: I'm only available Tuesday-Thursday.
 
+
+
+
+
+## Oscar Levin
+
+Email: <oscar.levin@unco.edu>
+
+GitHub username: [@OscarLevin](https://github.com/oscarlevin)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+I am the author of the open source undergraduate textbook [*Discrete Mathematics: an Open Introduction*](https://discrete.openmathbooks.org/dmoi3.html) and through that project have become heavily involved in supporting the PreTeXt project.  I'm the lead developer of the [PreTeXt-CLI](https://github.com/PreTeXtBook/pretext-cli) and VS Code PreTeXt extension [pretext-tools](https://github.com/oscarlevin/pretext-tools).  Both of these are intended to help mathematicians get started authoring in PreTeXt.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+This is an exciting time for the advancement of mathematics. I do not know where generative AI and proof assistants will take us, but even just with the increased availability of content, both for learning basic mathematics and for cutting edge research, there is a huge potential for giant leaps forward.  
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+We need more people involved in mathematics, especially people from diverse backgrounds who can bring in new ideas. Thus we must proved access to the entirety of mathematical knowledge to everyone, regardless of social status or physical limitations.  
+
+- What do you hope have happen at our workshop?
+
+My main focus continues to be the communication of mathematics, and I am committed to promoting PreTeXt as a means for making mathematics accessible.  My next big project is to ensure that PreTeXt can be used for authoring of research papers. I hope to make a good start on this, by at least identifying what work needs to be done, at this workshop.
+
+
+
+
+## Robert Y. Lewis
+
+Email: <robert_lewis@brown.edu>
+
+GitHub username: [@robertylewis](https://github.com/robertylewis)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+I have been heavily involved in the community around the Lean proof assistant's mathematical library [mathlib](https://github.com/leanprover-community/mathlib4) for about as long as it's existed. I'm a member of the community admin team and a mathlib maintainer, focusing on tactics and automation for proofs. At various points I've worked on CI, infrastructure, documentation, and community organization.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Proof assistants are a way of the future for mathematical communication. It's been fascinating to see the Lean community grow over the years and adopt language and terminology from software development. As a way of producing and disseminating knowledge for researchers and students alike, I think we're still barely scratching the surface of what proof assistants can offer.
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+From the proof assistant perspective, closed source software (or libraries) is pretty much a non-starter. More broadly, mathematics of all kinds involves trusting the provenance of information, which is hard to do with closed source software. Openness in many ways -- public conversation, decision making, history -- has been a core part of the Lean community and I strongly believe it wouldn't have worked without this.
+
+- What do you hope to have happen at our workshop?
+
+I would love to learn about how different communities have approached the problem of getting academic credit for their work. Do you have your own venues, or do you publish in general mathematics journals? How do you fund and hire for infrastructure development? Are there permanent non-academic positions in your communities, and if so, how are these structured? 
+
+
+
+
+## David Lowry-Duda
+
+Email: <david@lowryduda.com>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+
+
+
+## Melissa Lynn 
+
+Email: <lynn0032@gmail.com>
+
+GitHub username: [@YourUserName](https://github.com/YourUserName)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+
+
+
+## Ken Monks
+
+Email: <monks@scranton.edu>
+
+GitHub username: [@kenmonks](https://github.com/kenmonks)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+Most of my engagement has been in developing _Lurch: a word processer for checking mathematical proofs_ (joint with Nathan Carter). The goal of the project is to create a client side web application that can check proofs written using standard mathematical notation and conventions (one might humorously say that if Gentzen strove to create natural deduction, then we are striving to create super-natural deduction). I also develop and maintain custom server side software used for mathematics instruction and assessment at my university. 
+
+I have used both software projects in the classroom for the past twenty years. As the director of [_Prove it! Math Academy_](https://proveitmath.org) (a residential summer program for high school math enthusiasts) and coach (with Don Davis) of the [Lehigh Valley ARML](https://www.lehigh.edu/~dmd1/arml.html) team, much of my engagement with cyberinfrastructure involves providing online resources for the training of young aspiring mathematicians.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+In addition to all of the obvious ways that it enhances computational and collaborative research, and the dissemination and searching of results, it also allows us to provide useful resources for the training and education of the next generation of mathematicians in a way that can reach a larger audience.  
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+Having open source resources, especially those that run entirely in a web browser, drastically reduces the financial and hardware barriers for adoption of those resources, and allows instructors and researchers to customize software and add features to meet their own needs.
+
+- What do you hope have happen at our workshop
+
+Many open source projects thrive when they develop a community of contributors and users that are passionate about the project, and a workshop such as this one can facilitate forming such a community.  There are several open source projects for the dissemination, exposition, and creation of mathematical content that are closely related to what we are trying to accomplish with _Lurch_ and _Prove it!_ (e.g. [AsciiMath](http://asciimath.org), [Space Math](https://aimath.org/~farmer/spacemath), [PreTeXt](https://pretextbook.org), [Lean](https://lean-lang.org)) and this seems to be the right workshop for these and related topics.
+
+
+
+
+
+
+## Scott Morrison
+
+Email: <scott.morrison@gmail.com>
+
+GitHub username: [@semorrison](https://github.com/semorrison)
+
+- *Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.*
+
+I'm one of the developers of the [Lean](https://lean-lang.org/) programming language and proof assistant (working at the [Lean Focused Research Organization](https://lean-fro.org/)), and a maintainer of [Mathlib](https://github.com/leanprover-community/mathlib4), the central open-source library for formalized mathematics in Lean. Previously I've been on the mathematics advisory committee for ArXiv, as well as a moderator for [math.QA](https://arxiv.org/list/math.QA/recent), and a founding moderator of MathOverflow.
+
+- *What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?*
+
+Formalized mathematics is today still too cumbersome to be relevant for most working mathematicians, but we are hopefully at the cusp of a significant change. The Lean theorem prover has already seen substantial adoption by mathematicians (c.f. [Scholze](https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/) and the Liquid Tensor Experiment, and Tao's recent [explorations](https://mathstodon.xyz/@tao/111211763631515838) with Lean), and the supporting the mathematics community is a high priority for the Lean development team. As the community learns more about the automation and assistance mathematicians need to formalize their work with less effort, and about how working with an interactive theorem prover can actually generate new mathematical insights, the experience will keep improving.
+
+We're also very excited about the arrival of large language models, and we working with multiple external teams who are developing language models for mathematics that work in close concert with the Lean interactive theorem prover. As the models generate candidate proof steps, they  are fed to Lean, which can identify mistakes and precisely track the remaining proof goals. This gives real-time feedback and verification, available during the training stages, allowing for autonomous self-teaching of mathematical proof techniques. This work is still has a long way to go, but already there are large language models fine-tuned on the Lean corpus which can be used to give proof suggestions during an interactive session.
+
+We've recently seen an interesting new model for mathematical collaboration developing during some of the large-scale formalization efforts in Lean (particularly the [Liquid Tensor Experiment](https://leanprover-community.github.io/liquid/), the [Sphere Eversion](https://leanprover-community.github.io/sphere-eversion/) project, and the [Fermat's Last Theorem](https://leanprover-community.github.io/flt-regular/blueprint/) [projects](https://leanprover.zulipchat.com/#narrow/stream/113486-announce/topic/Formalising.20Fermat/near/394513901)). Because the Lean theorem prover precisely tracks the proof goals remaining at any point in any argument, we've found that it's possible to work in larger distributed teams than appears to be possible in conventional "pen-and-paper" collaborations. An author sketching a high level argument can leave what are known as `sorry`s (i.e. proof steps which just make the goal disappear, tracked by a warning at compile time), which other authors can asynchronously come and fill in. The goal at any sorry is always fully specified, and all definitions are just a mouse-click away. 
+Soon LLM agents will be available that collaborate via a git repository on a mathematical proof with `sorry`s!
+
+The Lean FRO is working on a new documentation model for Lean code, which we hope will change how mathematicians think about formalized mathematics. We want something that supports machine verification, interaction with proof assistants (conventional automation and AI),  and drilling down to details, all at the same time as encouraging clear natural language exposition and enabling translation to beautiful TeX.
+
+- *What do you feel is the value of open-source specifically in advancing mathematical knowledge?*
+
+Open-source per se is just obvious at this point --- how else could mathematical knowledge work? Perhaps under-appreciated is the importance of commercially compatible open source. The interactive and automatic theorem provers, and mathematical databases, which are available under commercially compatible open source licenses are more likely to do well. Like it or not, the resources available when your system has industrial users make things possible that will never happen with purely hobbyist or academic open source projects.
+
+- *What do you hope to have happen at our workshop?*
+
+Learn what everyone is doing! Learn about the immediate steps we can take to make interactive theorem proving in Lean more useful in mathematics research and education. Teach a bit about Lean to anyone interested.
+
+
+
+
+
 ## Christelle Vincent
 
 GitHub username: [@christellevincent](https://github.com/christellevincent)
@@ -284,26 +475,6 @@ Again, open-source is critical for inclusion and accessibility. A Magma license,
 - What do you hope to have happen at our workshop?
 
 I hope that significant thought and care will be given to how we can ensure that open-source _development_ is accessible to all. Currently, the community heavily skews male and white. This reflects, I believe, opportunities that students have to develop coding skills in high school and at the undergraduate levels. To compensate for this and bring equity to the field, we must be ready to explicitly train mathematicians of all backgrounds in basic programming, and give them plenty of opportunities to join us. I was extremely lucky to be welcomed into the LMFDB community, several senior people spent several workshops over years helping me figure out Github and the development process so that I could contribute positively. I am not sure exactly how to do this; we have had some success at Sage Days 87 when Mckenzie West led parallel sessions for beginners and made herself available as a point person to help. Unfortunately this affected her ability to participate in the workshop, so we need solutions that are also equitable in how they distribute the burden of welcoming newcomers.
-
-## Oscar Levin
-
-GitHub username: [@OscarLevin](https://github.com/oscarlevin)
-
-- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
-
-I am the author of the open source undergraduate textbook [*Discrete Mathematics: an Open Introduction*](https://discrete.openmathbooks.org/dmoi3.html) and through that project have become heavily involved in supporting the PreTeXt project.  I'm the lead developer of the [PreTeXt-CLI](https://github.com/PreTeXtBook/pretext-cli) and VS Code PreTeXt extension [pretext-tools](https://github.com/oscarlevin/pretext-tools).  Both of these are intended to help mathematicians get started authoring in PreTeXt.
-
-- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-
-This is an exciting time for the advancement of mathematics. I do not know where generative AI and proof assistants will take us, but even just with the increased availability of content, both for learning basic mathematics and for cutting edge research, there is a huge potential for giant leaps forward.  
-
-- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
-
-We need more people involved in mathematics, especially people from diverse backgrounds who can bring in new ideas. Thus we must proved access to the entirety of mathematical knowledge to everyone, regardless of social status or physical limitations.  
-
-- What do you hope have happen at our workshop?
-
-My main focus continues to be the communication of mathematics, and I am committed to promoting PreTeXt as a means for making mathematics accessible.  My next big project is to ensure that PreTeXt can be used for authoring of research papers. I hope to make a good start on this, by at least identifying what work needs to be done, at this workshop.
 
 ## Florian Rabe
 
@@ -334,48 +505,6 @@ This sentiment is shared widely among colleagues I've interacted with.
 I'm not sure yet as I only know a few of the participants.
 But in general I want to support global initiatives to standardize interfaces for mathematical software systems, including both the engineering aspects (protocols, formats, etc.) and the mathematical aspects (such as ontologies of mathematical concepts including types, notations, etc.).
 
-## Robert Y. Lewis
-
-GitHub username: [@robertylewis](https://github.com/robertylewis)
-
-- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
-
-I have been heavily involved in the community around the Lean proof assistant's mathematical library [mathlib](https://github.com/leanprover-community/mathlib4) for about as long as it's existed. I'm a member of the community admin team and a mathlib maintainer, focusing on tactics and automation for proofs. At various points I've worked on CI, infrastructure, documentation, and community organization.
-
-- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-
-Proof assistants are a way of the future for mathematical communication. It's been fascinating to see the Lean community grow over the years and adopt language and terminology from software development. As a way of producing and disseminating knowledge for researchers and students alike, I think we're still barely scratching the surface of what proof assistants can offer.
-
-- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
-
-From the proof assistant perspective, closed source software (or libraries) is pretty much a non-starter. More broadly, mathematics of all kinds involves trusting the provenance of information, which is hard to do with closed source software. Openness in many ways -- public conversation, decision making, history -- has been a core part of the Lean community and I strongly believe it wouldn't have worked without this.
-
-- What do you hope to have happen at our workshop?
-
-I would love to learn about how different communities have approached the problem of getting academic credit for their work. Do you have your own venues, or do you publish in general mathematics journals? How do you fund and hire for infrastructure development? Are there permanent non-academic positions in your communities, and if so, how are these structured? 
-
-## Ken Monks
-
-GitHub username: [@kenmonks](https://github.com/kenmonks)
-
-- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
-
-Most of my engagement has been in developing _Lurch: a word processer for checking mathematical proofs_ (joint with Nathan Carter). The goal of the project is to create a client side web application that can check proofs written using standard mathematical notation and conventions (one might humorously say that if Gentzen strove to create natural deduction, then we are striving to create super-natural deduction). I also develop and maintain custom server side software used for mathematics instruction and assessment at my university. 
-
-I have used both software projects in the classroom for the past twenty years. As the director of [_Prove it! Math Academy_](https://proveitmath.org) (a residential summer program for high school math enthusiasts) and coach (with Don Davis) of the [Lehigh Valley ARML](https://www.lehigh.edu/~dmd1/arml.html) team, much of my engagement with cyberinfrastructure involves providing online resources for the training of young aspiring mathematicians.
-
-- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-
-In addition to all of the obvious ways that it enhances computational and collaborative research, and the dissemination and searching of results, it also allows us to provide useful resources for the training and education of the next generation of mathematicians in a way that can reach a larger audience.  
-
-- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
-
-Having open source resources, especially those that run entirely in a web browser, drastically reduces the financial and hardware barriers for adoption of those resources, and allows instructors and researchers to customize software and add features to meet their own needs.
-
-- What do you hope have happen at our workshop
-
-Many open source projects thrive when they develop a community of contributors and users that are passionate about the project, and a workshop such as this one can facilitate forming such a community.  There are several open source projects for the dissemination, exposition, and creation of mathematical content that are closely related to what we are trying to accomplish with _Lurch_ and _Prove it!_ (e.g. [AsciiMath](http://asciimath.org), [Space Math](https://aimath.org/~farmer/spacemath), [PreTeXt](https://pretextbook.org), [Lean](https://lean-lang.org)) and this seems to be the right workshop for these and related topics.
-
 
 ## Brandon Sisler
 
@@ -396,30 +525,3 @@ Open-source knowledge is vital in spurring innovation, and in developing new too
 - What do you hope to have happen at our workshop?
 
 I would like to meet a lot of people who are interested in learning about theorem provers and find even more who are interested in teaching me more about them! Specifically, I would like to help people familiarize themselves with Lean4 or Coq (although I am a little rusty there), but would more than love to have someone help me work with Agda (which admittedly I have found difficult). In short, I want to find people who want to formalize mathematics and make connections!
-
-## Scott Morrison
-
-GitHub username: [@semorrison](https://github.com/semorrison)
-
-- *Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.*
-
-I'm one of the developers of the [Lean](https://lean-lang.org/) programming language and proof assistant (working at the [Lean Focused Research Organization](https://lean-fro.org/)), and a maintainer of [Mathlib](https://github.com/leanprover-community/mathlib4), the central open-source library for formalized mathematics in Lean. Previously I've been on the mathematics advisory committee for ArXiv, as well as a moderator for [math.QA](https://arxiv.org/list/math.QA/recent), and a founding moderator of MathOverflow.
-
-- *What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?*
-
-Formalized mathematics is today still too cumbersome to be relevant for most working mathematicians, but we are hopefully at the cusp of a significant change. The Lean theorem prover has already seen substantial adoption by mathematicians (c.f. [Scholze](https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/) and the Liquid Tensor Experiment, and Tao's recent [explorations](https://mathstodon.xyz/@tao/111211763631515838) with Lean), and the supporting the mathematics community is a high priority for the Lean development team. As the community learns more about the automation and assistance mathematicians need to formalize their work with less effort, and about how working with an interactive theorem prover can actually generate new mathematical insights, the experience will keep improving.
-
-We're also very excited about the arrival of large language models, and we working with multiple external teams who are developing language models for mathematics that work in close concert with the Lean interactive theorem prover. As the models generate candidate proof steps, they  are fed to Lean, which can identify mistakes and precisely track the remaining proof goals. This gives real-time feedback and verification, available during the training stages, allowing for autonomous self-teaching of mathematical proof techniques. This work is still has a long way to go, but already there are large language models fine-tuned on the Lean corpus which can be used to give proof suggestions during an interactive session.
-
-We've recently seen an interesting new model for mathematical collaboration developing during some of the large-scale formalization efforts in Lean (particularly the [Liquid Tensor Experiment](https://leanprover-community.github.io/liquid/), the [Sphere Eversion](https://leanprover-community.github.io/sphere-eversion/) project, and the [Fermat's Last Theorem](https://leanprover-community.github.io/flt-regular/blueprint/) [projects](https://leanprover.zulipchat.com/#narrow/stream/113486-announce/topic/Formalising.20Fermat/near/394513901)). Because the Lean theorem prover precisely tracks the proof goals remaining at any point in any argument, we've found that it's possible to work in larger distributed teams than appears to be possible in conventional "pen-and-paper" collaborations. An author sketching a high level argument can leave what are known as `sorry`s (i.e. proof steps which just make the goal disappear, tracked by a warning at compile time), which other authors can asynchronously come and fill in. The goal at any sorry is always fully specified, and all definitions are just a mouse-click away. 
-Soon LLM agents will be available that collaborate via a git repository on a mathematical proof with `sorry`s!
-
-The Lean FRO is working on a new documentation model for Lean code, which we hope will change how mathematicians think about formalized mathematics. We want something that supports machine verification, interaction with proof assistants (conventional automation and AI),  and drilling down to details, all at the same time as encouraging clear natural language exposition and enabling translation to beautiful TeX.
-
-- *What do you feel is the value of open-source specifically in advancing mathematical knowledge?*
-
-Open-source per se is just obvious at this point --- how else could mathematical knowledge work? Perhaps under-appreciated is the importance of commercially compatible open source. The interactive and automatic theorem provers, and mathematical databases, which are available under commercially compatible open source licenses are more likely to do well. Like it or not, the resources available when your system has industrial users make things possible that will never happen with purely hobbyist or academic open source projects.
-
-- *What do you hope to have happen at our workshop?*
-
-Learn what everyone is doing! Learn about the immediate steps we can take to make interactive theorem proving in Lean more useful in mathematics research and education. Teach a bit about Lean to anyone interested.
