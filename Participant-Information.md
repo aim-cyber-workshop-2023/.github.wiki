@@ -289,3 +289,29 @@ Open-source knowledge is vital in spurring innovation, and in developing new too
 
 I would like to meet a lot of people who are interested in learning about theorem provers and find even more who are interested in teaching me more about them! Specifically, I would like to help people familiarize themselves with Lean4 or Coq (although I am a little rusty there), but would more than love to have someone help me work with Agda (which admittedly I have found difficult). In short, I want to find people who want to formalize mathematics and make connections!
 
+## Scott Morrison
+
+GitHub username: [@semorrison](https://github.com/semorrison)
+
+- *Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.*
+
+I'm one of the developers of the [Lean](https://lean-lang.org/) programming language and proof assistant (working at the [Lean Focused Research Organization](https://lean-fro.org/)), and a maintainer of [Mathlib](https://github.com/leanprover-community/mathlib4), the central open-source library for formalized mathematics in Lean. Previously I've been on the mathematics advisory committee for ArXiv, as well as a moderator for [math.QA](https://arxiv.org/list/math.QA/recent), and a founding moderator of MathOverflow.
+
+- *What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?*
+
+Formalized mathematics is today still too cumbersome to be relevant for most working mathematicians, but we are hopefully at the cusp of a significant change. The Lean theorem prover has already seen substantial adoption by mathematicians (c.f. [Scholze](https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/) and the Liquid Tensor Experiment, and Tao's recent [explorations](https://mathstodon.xyz/@tao/111211763631515838) with Lean), and the supporting the mathematics community is a high priority for the Lean development team. As the community learns more about the automation and assistance mathematicians need to formalize their work with less effort, and about how working with an interactive theorem prover can actually generate new mathematical insights, the experience will keep improving.
+
+We're also very excited about the arrival of large language models, and we working with multiple external teams who are developing language models for mathematics that work in close concert with the Lean interactive theorem prover. As the models generate candidate proof steps, they  are fed to Lean, which can identify mistakes and precisely track the remaining proof goals. This gives real-time feedback and verification, available during the training stages, allowing for autonomous self-teaching of mathematical proof techniques. This work is still has a long way to go, but already there are large language models fine-tuned on the Lean corpus which can be used to give proof suggestions during an interactive session.
+
+We've recently seen an interesting new model for mathematical collaboration developing during some of the large-scale formalization efforts in Lean (particularly the [Liquid Tensor Experiment](https://leanprover-community.github.io/liquid/), the [Sphere Eversion](https://leanprover-community.github.io/sphere-eversion/) project, and the [Fermat's Last Theorem](https://leanprover-community.github.io/flt-regular/blueprint/) [projects](https://leanprover.zulipchat.com/#narrow/stream/113486-announce/topic/Formalising.20Fermat/near/394513901)). Because the Lean theorem prover precisely tracks the proof goals remaining at any point in any argument, we've found that it's possible to work in larger distributed teams than appears to be possible in conventional "pen-and-paper" collaborations. An author sketching a high level argument can leave what are known as `sorry`s (i.e. proof steps which just make the goal disappear, tracked by a warning at compile time), which other authors can asynchronously come and fill in. The goal at any sorry is always fully specified, and all definitions are just a mouse-click away. 
+Soon LLM agents will be available that collaborate via a git repository on a mathematical proof with `sorry`s!
+
+The Lean FRO is working on a new documentation model for Lean code, which we hope will change how mathematicians think about formalized mathematics. We want something that supports machine verification, interaction with proof assistants (conventional automation and AI),  and drilling down to details, all at the same time as encouraging clear natural language exposition and enabling translation to beautiful TeX.
+
+- *What do you feel is the value of open-source specifically in advancing mathematical knowledge?*
+
+Open-source per se is just obvious at this point --- how else could mathematical knowledge work? Perhaps under-appreciated is the importance of commercially compatible open source. The interactive and automatic theorem provers, and mathematical databases, which are available under commercially compatible open source licenses are more likely to do well. Like it or not, the resources available when your system has industrial users make things possible that will never happen with purely hobbyist or academic open source projects.
+
+- *What do you hope to have happen at our workshop?*
+
+Learn what everyone is doing! Learn about the immediate steps we can take to make interactive theorem proving in Lean more useful in mathematics research and education. Teach a bit about Lean to anyone interested.
