@@ -175,19 +175,22 @@ modular forms possibly exist". Is this something we can solve using current tech
 
 Email: valeria@topos.institute
 
-GitHub username: [@vcvpaiva] (https://github.com/vcvpaiva
+GitHub username: [@vcvpaiva] (https://github.com/vcvpaiva)
 
 - Provide a brief description of your engagement in math cyberinfrastructure -
 
-I have used many math open-source distributed systems like the wiki nLab, Wikipedia, WikiData, the Encyclopedia of Proof Systems, etc. I have more recently engaged  on a project called Network Mathematics at the Topos Institute. We applied for funding, and while it has not been secured, we have been working on three smaller prototypes: Parmesan (see http://www.jacobcollard.com/parmesan2/), MathGloss (see https://mathgloss.github.io/MathGloss/database) and MathChat (the annotator tool is at https://gaoq111.github.io/math_concept_annotation/).
+I have used many math open-source distributed systems like the wiki nLab, Wikipedia, WikiData, the Encyclopedia of Proof Systems, etc. I have more recently engaged  on a project called Network Mathematics at the Topos Institute. We applied for funding, and while it has not been secured, we have been working on three smaller prototypes: Parmesan -- for searching categorical concepts(see http://www.jacobcollard.com/parmesan2/), MathGloss (see https://mathgloss.github.io/MathGloss/database) for unifying concepts of undergraduate mathematics and mapping them to provers; and MathChat, using generative AI for mathematical concept extraction (the annotator tool is at https://gaoq111.github.io/math_concept_annotation/).
 
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-Historically I was involved with interactive theorem provers (HOL and Isabelle, while at Cambridge University). Since I moved to California, a long while back, I have been working on semantics of Natural Language (9 years at Xerox PARC, then in various other places) and since the pandemic I thought I would try to use NLP tools to deal with mathematical text. So I think the role of cyberinfrastructure is making it easier for mathematiciasn to communicate with other humans, who want to learn and use mathematics.
+
+Historically I was first involved with interactive theorem provers (HOL and Isabelle, while at Cambridge University). Since I moved to California, a long while back, I have been working on semantics of Natural Language (9 years at Xerox PARC, then in various other places) and since the pandemic I thought I would try to use NLP tools to deal with mathematical text. So I think the role of cyberinfrastructure is making it easier for mathematicians to communicate with other humans (mathematicians or not), who want to learn and use mathematics.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
-Open source software and data is essential to the role of advancing mathematical knowledge. We have enough problems getting people to pay attention to mathematics, if we add an economic barrier, we have no chances of making mathematics more boradly accessible. And if math is not accessible, it won't be important and it will dwinddle and die.
+
+Open source software and data is essential to the role of advancing mathematical knowledge. We have enough problems getting people to pay attention to mathematics, if we add an economic barrier, we have no chances of making mathematics more broadly accessible. And if math is not accessible, it won't be important and it will dwinddle and die.
 
 - What do you hope to have happen at our workshop?
+
 I hope to meet others who are interested in making mathematics more accessible to underrepresented demographics. I hope to get to know more about the work of the CAS people (I have a vague understanding of the theorem provers and proof assistants, but know nothing about the issues with CAS systems.) I hope to convince some people that language can be a serious ally on the project of making math more accessible.
 
 ## Tom Edgar
