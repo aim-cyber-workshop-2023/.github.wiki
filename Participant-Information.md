@@ -528,15 +528,34 @@ But in general I want to support global initiatives to standardize interfaces fo
 
 Email: <roed@mit.edu>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@roed314](https://github.com/roed314)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+  - I have been involved as a developer of [SageMath](https://sagemath.org) since Sage Days 1 in 2006 (from an undergraduate research project with @kedlaya).  I work mostly on p-adic computation there, but have also contributed to finite fields, other parts of number theory and algebra, moving to git and github, and the coercion system (used to do arithmetic with elements in different parents).
+  - I am an associate editor for the [LMFDB](https://beta.lmfdb.org) and have participated in the creation of databases of [abelian varieties over finite fields](https://beta.lmfdb.org/Variety/Abelian/Fq/), [classical modular forms](https://beta.lmfdb.org/ModularForm/GL2/Q/holomorphic/), [finite groups](https://beta.lmfdb.org/Groups/Abstract/), and [modular curves](https://beta.lmfdb.org/ModularCurve/Q/) (collaborating with @edgarcosta, @kedlaya, @christellevincent, @SamSchiavone, @davidlowryduda, and others).  I have also worked on the LMFDB's underlying infrastructure, including the underlying SQL database and abstracting the UI elements to make it easier to add new sections.
+  - I am a cofounder of [researchseminars](https://researchseminars.org) (along with @edgarcosta).
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+  - Software and websites have the capability to scale to a large, worldwide audience.  I think these tools are invaluable in making it possible for everyone to have the opportunity to learn, explore and eventually help push our collective knowledge forward.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+  - Others have already outlined many benefits of open source; for me the following are the most important in a mathematical context:
+  - Open source is more accessible to people around the world without the resources to afford costly software like Magma, Matlab and Mathematica.  This public-good aspect aligns with academia's mission to advance knowledge.
+  - It's possible for any user to examine the underlying algorithms, modify or extend them, and explain to others how they work.  This feature greatly expands the pool of people available to work on a given piece of software (though, of course, there are a lot of factors that go into how many people actually choose to do so).
+  - Open source projects usually have publicly available bug trackers, unlike their closed source competitors.  This makes users more aware of the inevitable bugs which can affect the correctness of computations.
+  - Open source makes it easier to build upon other tools.
+
 - What do you hope to have happen at our workshop?
+
+  - I hope to learn about many exciting project that others are working on!
+  - I would like to work on a database of mathematical databases, following in the footsteps of [this inde](https://mathdb.mathhub.info/) created by @katjabercic.
+  - I hope to get feedback from others on the database of finite groups, which is a new section of the LMFDB, and how to make it more useful beyond number theory
+  - I would be happy to find people interested in building mathematical databases in other parts of mathematics (outside number theory) who might benefit from using the LMFDB as a model or a foundation.
+  - Following @christellevincent's suggestions, I would like to brainstorm ways to create online venues to help bring more people into open source projects.
+  - I would like to discuss how Lean and natural language processing tools might be used to build a structured search engine for mathematical results in the literature.  I'm far from an expert on these topics, but I've dreamed of such a tool for several years and this seems like a good group to discuss it with.
 
 
 ## Sam Schiavone
