@@ -379,17 +379,37 @@ I would love to learn about how different communities have approached the proble
 
 Email: <david@lowryduda.com>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@davidlowryduda](https://github.com/davidlowryduda)
 
-- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
-- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+* I have been an editor and maintainer of the [LMFDB](https://www.lmfdb.org/) since 2016 (collaborating with @edgarcosta, @roed314, @kedlaya, @christellevincent, @SamSchiavone also here). My first postdoc, at the University of Warwick, included writing math software and contributing to the LMFDB as a key component. My second (and current) postdoc also includes writing math software and I still contribute to the LMFDB.
 
-- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+* I am a developer and user of [SageMath](https://sagemath.org/), though I haven't contributed much in the last couple of years.
 
-- What do you hope to have happen at our workshop?
+* I have been a moderator on [MathSE](https://math.stackexchange.com/users/9754/davidlowryduda) since 2012, and am currently one of the longest serving moderators (tied with [robjohn](https://math.stackexchange.com/users/13854/robjohn)).
 
+What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
 
+* Technology underlies almost all aspects of modern research. From tools enabling meetings and new collaborations, to organizational forum and chat software, to the media we use to distribute our understanding, and the compilations and databases containing the results we've shown --- cyberinfrasture powers it all. It is a series of several small miracles that there has been any consistency given the lack of broad organization!
+
+What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- I see three major aspects.
+
+  * First, for research itself (e.g. when the research output is an algorithm, or software that purports to compute something, or data computed from some new algorithm), I think it's essential to be able to verify the source. In research, it's not the results that are important --- it's the understanding. And black-boxes don't contribute to understanding.
+
+  * Second, for broader cyberinfrastructure, open-source guarantees ease of access and (with the right licenses) allows customization. If you want to take what I've done and modify it to better suit your needs, you can!
+
+  * Finally, I think open source enables the sorts of communities that involve contributors at various stages of their career. For example, it is possible for undergraduate students, graduate students, postdocs, professors, or non-academic mathematicians to contribute to different aspects of sage. Writing software can itself be a learning opportunity.
+
+What do you hope to have happen at our workshop?
+
+* Something I think about a lot is how many small communities or organizations create some software or cyberinfrastructure, work on it for a while, and then life gets in the way. Is there a way that the broader community of creators and contributors of cyberinfrastructure can come together to help each other flourish? I think it's possible to thrive together, instead of slowly dying out. How? I don't know, but I think this is important. 
+
+* For [years](https://mathoverflow.net/a/213276/14508) and [years](https://math.blogoverflow.com/2015/05/10/growth-statistics-on-math-se/) and [years](https://github.com/OpenDreamKit/OpenDreamKit/blob/master/WP6/D6.5/report-final.pdf), I've dreamed of better tools to enable *searching* through math. One major utility of the LMFDB is that it enables searching through various mathematical structures.
+
+* I echo @christellevincent.
 
 
 ## Melissa Lynn 
