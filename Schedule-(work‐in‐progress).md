@@ -1,8 +1,9 @@
-- Monday Morning
+- Monday Morning 9-12
+   - Introductions
    - David: LMFDB
    - Steven: Topology Atlas/science gateways
    - SageMath
-- Potential Monday Afternoon Workshops
+- Potential Monday Afternoon Workshops 2-5pm
    - Documents
    - Databases
    - Gateways
