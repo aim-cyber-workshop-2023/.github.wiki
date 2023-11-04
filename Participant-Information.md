@@ -114,7 +114,7 @@ I think most folks who think about the sociotechnical infrastucture for doing ma
 
 Email: <edgarc@mit.edu>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@EdgarCosta](https://github.com/edgarcosta)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
