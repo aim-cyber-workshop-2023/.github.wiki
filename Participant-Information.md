@@ -118,7 +118,11 @@ GitHub username: [@EdgarCosta](https://github.com/edgarcosta)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I have developed code for SageMath, Magma, LMFDB, and researchseminars.org, as well as organized or participated in Sage Days.
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
