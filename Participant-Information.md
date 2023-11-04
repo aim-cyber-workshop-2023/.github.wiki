@@ -262,15 +262,33 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 Email: <dginev@kwarc.info>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@dginev](https://github.com/dginev)
 
-- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+- *Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.*
 
-- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+  - I am a co-developer of [LaTeXML](https://github.com/brucemiller/latexml)
+  - I am a member of the W3C Math working group, currently helping with the fourth edition of MathML. Notably [MathML Intent](https://w3c.github.io/mathml/#mixing_intent) for accessibility and [MathML Core](https://w3c.github.io/mathml-core/) for browser rendering.
+  - I am a liaison and contractor with NIST's Digital Library of Mathematical Functions ([DLMF](https://dlmf.nist.gov/)).
+  - I am also a liaison with arXiv's [HTML papers project](https://info.arxiv.org/about/accessible_HTML.html), and created its precursor project [ar5iv](https://ar5iv.labs.arxiv.org/).
+  - My research focus is on semantic enrichment of mathematical syntax, as found in natural language, e.g. within arXiv articles. I experiment with both classic grammar-based approaches, as well as modern deep-learning techniques.
 
-- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+- *What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?*
+  
+  It is very similar to its role in streamlining software development. The established digital workflows of math practitioners need reliable software support. The more standard the workflow, the more central it is to establish and maintain the underlying tools and protocols. A successful piece of cyberinfrastructure is much akin to a physical bridge or road - it is easy to forget and assume for granted, a small but trusted part of the larger research landscape.
 
-- What do you hope to have happen at our workshop?
+- *What do you feel is the value of open-source specifically in advancing mathematical knowledge?*
+
+  1. Reuse. A community-scale effort in building mathematical knowledge can only be sustained if we can build on top of third-party work, in an open and reliable manner.
+  2. Availability. We should not have to needlessly deprecate software components only because of an economic downturn in some distant jurisdiction.
+  3. Transparency. It is a major boost to scientific progress to have existing work fully available for review, validation and reproduction.
+  4. Global access. Practitioners from low-resource backgrounds benefit greatly from the best-in-class tools being freely available for research.
+
+- *What do you hope to have happen at our workshop?*
+  
+  I hope all participants will gain a broad overview of the existing pillars in cyberinfrastructure for math practitioners. I would also like to become more familiar with how research mathematicians perceive their available ecosystem of tools in 2023.
+  On the flip side, I want to offer a bridge to the projects I am involved in, collecting feedback and suggestions for both the technological and social paths we can take going forward.
+
+
 
 ## Benjamin Hutz 
 
