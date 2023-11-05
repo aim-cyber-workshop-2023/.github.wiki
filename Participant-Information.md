@@ -154,7 +154,7 @@ Knowledge should be free. As we work towards improving our digital tools, we sho
 
 - What do you hope to have happen at our workshop?
 
-I want to learn enough Lean and Mathlib to be dangerous. And by "be dangerous", I mean ~"prove that a finite discrete space is T1, and start thinking about how to integrating proofs like that into the π-base".
+I want to learn enough Lean and Mathlib to be dangerous. And by "be dangerous", I mean ~"prove that a finite discrete space is T1, and start thinking about how to integrate proofs like that into the π-base".
 
 
 ## Håvard Damm-Johnsen
