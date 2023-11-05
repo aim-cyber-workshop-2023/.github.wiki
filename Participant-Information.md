@@ -136,18 +136,25 @@ I have developed code for SageMath, Magma, LMFDB, and researchseminars.org, as w
 
 Email: <james.dabbs@gmail.com>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@jamesdabbs](https://github.com/jamesdabbs)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I'm the original / lead developer of the [π-base](https://topology.pi-base.org/).
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+My day job is software engineering in the developer productivity space. I'm a _big_ believer in tools that lower incidental cognitive load, and let the humans in the loop focus on the interesting creative problems. Our tools could do a lot more to assist, invite, and spark curiosity and exploration.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+I spent one summer in La Paz, Bolivia. I had effectively no internet access, except when I went to the local college library. At the start of the summer, I printed out [Hatcher's Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf) because it was interesting, and because it was free. I spent most of that summer thumbing through it, and much of the next several years studying topology. I don't know where I'd be today if that book was only available in hardcopy.
+
+Knowledge should be free. As we work towards improving our digital tools, we should similarly work to make sure that the software and the data remain available to anyone who's curious.
+
 - What do you hope to have happen at our workshop?
 
-
-
+I want to learn enough Lean and Mathlib to be dangerous. And by "be dangerous", I mean ~"prove that a finite discrete space is T1, and start thinking about how to integrating proofs like that into the π-base".
 
 
 ## Håvard Damm-Johnsen
@@ -248,23 +255,17 @@ I'd like to understand how to connect "traditional" repositories (textbooks, wik
 
 Email: <efuller@fiu.edu>
 
-GitHub username: [@eddiefuller](https://github.com/eddiefuller)
+GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
-I was an early contributor to WebWork both for problem authoring and some backend coding for IP address restriction. I've more recently maintained portions of our custom iMathAS implementation here at FIU that we use in many courses as a replacement for publisher online homework systems. My current work uses R and Python in Jupyter Notebooks to conduct research and author documents in multiple collaborations.
-
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
-
-I see cyberinfrastructure as a way of increasing access to research tools for broader audiences including programming and compute platforms but also as a means of accelerating research by automating tasks, connecting data analytics more efficiently to publication, and enhancing educational experiences for students. Cyberinfrastructure facilitates the sharing of resources and amplifies collaborations between different groups including multidisciplinary teams as well as those from multiple institutions or locations. In education, cyberinfrastructure allows teachers to connect students with more authentic learning and research opportunities that are deeply linked to the pedagogy within their courses as well as to the actual resource materials such as textbooks and online homework systems.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
-Open source tools make it possible for larger and larger groups of participants to have access to the tools and to advance and improve them. Faculty, students, and researchers can all participate in the development of tools. 
-
 - What do you hope to have happen at our workshop?
 
-I hope to learn more about how tools like Jupyter and Sage are being used in research and education and what other tools may be out there currently. I'd also like to learn more about how others see the role of autonomous support tools like LLMs in coding, research and education.
+
 
 
 
