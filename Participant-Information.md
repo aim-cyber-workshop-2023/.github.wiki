@@ -667,17 +667,23 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 Email: <adtsma@rit.edu>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@atowsley42](https://github.com/atowsley42)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I've been an active [SageMath](sagemath.org/) user and developer (including organizing 2 SageDays). I'm also working with Ben Hutz and Paul Fili to create an online database of Arithmetic Dynamical Systems (similar to the LMFDB).
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Cyberinfrastructure provides critical computational tools for research. 
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+Open-source tools keep the means of research accessible to everyone. It also allows researchers to create and adapt tools to be applied to new avenues of research. 
+
 - What do you hope to have happen at our workshop?
 
-
+I hope to learn about funding sources for new projects and about best practices for online computation and data storage. 
 
 
 ## Christelle Vincent
