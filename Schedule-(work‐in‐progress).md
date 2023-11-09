@@ -1,7 +1,7 @@
 - Monday Morning 9-12 (databases)
    - Introductions
    - David: LMFDB
-   - Steven: pi-Base
+   - Christelle: LMFDB/SageMath
 - Potential Monday Afternoon Workshops 2-5pm
    - Databases
    - Documents
@@ -11,7 +11,7 @@
    - Gateways
 - Tuesday Morning (todo)
    - Rob: PreTeXt
-   - Lean/mathlib
-   - Topology Atlas/science gateways
-   - SageMath
+   - Scott: Lean/mathlib
+- Other possible talks
+   - Steven: pi-Base, or Topology Atlas/science gateways
    - Math.Stackexchange/MathOverflow
