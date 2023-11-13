@@ -441,17 +441,27 @@ What do you hope to have happen at our workshop?
 
 ## Melissa Lynn 
 
-Email: <lynn0032@gmail.com>
+Email: <lynn5@stolaf.edu>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@lynn0032](https://github.com/lynn0032)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+So far, my engagement has been on the education side. I've used Runestone Academy and Doenet in my courses, and made some small development contributions to these projects. In the future, I plan to continue and expand these contributions.
+
+On the research side, my engagement has been very limited. While finishing my PhD in Math, I tried using some tools for computations related to my thesis (I think I tried Sage and Macauley2), but they were not able to do interesting computations for my problem (way too slow), so I wrote custom code for my work. Since then, I have switched to computer science, and my scholarship has focused on developing educational materials as well as some data science.
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+It's very exciting to be able to leverage computational power to explore examples and ideas in mathematics, as well as to share ideas and results. I think the "mathematician of the future" will rely heavily on cyberinfrastructure in their work. They will use cyberinfrastructure to explore the body of research, finding published examples, open problems, conjectures etc. They will also use cyberinfrastructure to explore their topic of research - generating new examples, using deep learning to generate conjectures and ideas for their research, etc. They will use cyberinfrastructure as a first check for the correctness of their results, and use LLMs as an aid when writing papers to submit for publication.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+Open-source is critical. Proprietary tools widen the gap between the haves and the have-nots. Researchers at small schools with limited resources may not have access to these tools. With the increasing importance of cyberinfrastructure in the future, this could eventually make it impossible for researchers at small schools to contribute to the body of knowledge. I don't want that to be the future.
+
 - What do you hope to have happen at our workshop?
+
+I hope to learn about how others are using open-source cyberinfrastructure in research, and how they would like to use it in the future. I strongly believe in incorporating relevant tools in coursework for students, so I'm especially interested in how open-source projects for math research could be combined with educational materials to create some really exciting possibilities for students. I think that this kind of combination could be beneficial to both the development of research tools and educational tools. Designing research tools so that they could be used in education provides motivation to make the research tools user-friendly and accessible to novices, which creates opportunities for less-technology-inclined researchers (and graduate and undergraduate student researchers) to quickly learn and start to use the tool. Having good integration between research tools and educational tools also would benefit the educational tools, by helping push them to incorporate new functionality, and help "future-proof" them for advancements in mathematics. As mentioned above, such a combination could create some very exciting possibilities in how material is presented in courses.
 
 
 
