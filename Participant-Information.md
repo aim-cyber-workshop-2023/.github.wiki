@@ -312,16 +312,25 @@ GitHub username: [@dginev](https://github.com/dginev)
 
 Email: <benjamin.hutz@slu.edu>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@bhutz](https://github.com/bhutz)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I have contributed extensively to SageMath and have been recently working on a [database for arithmetic dynamical systems](https://github.com/bhutz/DAD).
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Computation and experimentation have a role in mathematics at all levels. Having a solid cyberinfrasctruture in place lowers the bar for participation and allows researchers to focus on doing new work rather than building basic tools.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+Open source allows for open collaborator and verification. Work of others can be verified independently and built upon for further development.
+
 - What do you hope to have happen at our workshop?
 
+I'd like to have discussions about support for building and maintaining cyberinfrastructure tools. While individuals or small groups are able to build useful tools independently having those tool survive and persist over time requires broader support.
+
+I'd like to learn more about how I can expand and maintain the [arithmetic dynamics database project](https://github.com/bhutz/DAD).
 
 
 
