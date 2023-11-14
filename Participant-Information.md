@@ -725,8 +725,13 @@ GitHub username: [@YourUserName](https://github.com/YourUserName)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I learned about the pi-base from my colleagues in set-theoretic topology and became more involved with contributing recently. 
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+In today's world I think cyberinfrastructure has a role in pretty much everything: recording mathematics, communicating mathematics, discovering/checking theorems, broadening participation, etc.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
 - What do you hope to have happen at our workshop?
+I hope that we learn from each other so that we can improve our platforms. I hope to have some time so that I can contribute (more than I have been). 
