@@ -619,18 +619,29 @@ GitHub username: [@roed314](https://github.com/roed314)
 
 Email: <sschiavo@mit.edu>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@SamSchiavone](https://github.com/SamSchiavone)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I do development for the LMFDB. I am the primary maintainer of the LMFDB’s Belyi maps collection. I also collaborated with David Roe and others in the creation of the database of finite groups in the LMFDB. I am also a longtime (anonymous) participant in Math Stack Exchange.
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Computers have and continue to be an incredibly useful tool in mathematics. They facilitate difficult computations, which allow us to explore the depths of our mathematical reality. We can also use computers and technology to try to better organize mathematical knowledge. Previously, many interesting mathematical objects were scattered in the literature in different articles, but now many of them can be found in curated mathematical databases. Similarly, sites such as the Stacks Project, Math Stack Exchange, and Math Overflow provide repositories of mathematical results. I think we can create even better structured collections of mathematical knowledge using cyberinfrastructure.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+The two main advantages of open-source I see are:
+
+Accessibility and inclusiveness. To use open-source resources, one is not obliged to purchase expensive software or licenses. This allows for a much broader audience, as having enough money or being affiliated with an academic institution are not requirements to use these resources.
+
+Correctness and reproducbility. If a result you’ve proven depends on a calculation done on a computer algebra system whose source code is not available, how can you be sure it is correct? Bugs are ever-present in code, but at least there is some hope of finding them yourself if you are able to view the source code.
+
 - What do you hope to have happen at our workshop?
 
+I hope to learn about projects other researchers are working on. Most of my development has been focused on the LMFDB, so it will be useful to gain a broader perspective of how computers and cyberinfrastructure are being used to advance mathematics.
 
-
+I hope to get feedback and suggestions for the databases to which I currently contribute.
 
 
 ## Brandon Sisler
