@@ -529,21 +529,39 @@ Learn what everyone is doing! Learn about the immediate steps we can take to mak
 
 
 
-## Wode Ni
+## Wode "Nimo" Ni
 
-Email: <woden@cs.cmu.edu>
+Email: [nimo@cmu.edu](mailto:nimo@cmu.edu)
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@wodeni](https://github.com/wodeni)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I'm a Ph.D. student and I spend most of time building tools. My main project is [Penrose](https://penrose.cs.cmu.edu/), a diagramming system that turns math notations into reusable diagrams. I prefer not to blindly build something that nobody finds helpful, so I employ methods from human-computer interaction to study how people do something (e.g. make diagrams) and design my tools based on real-world observations. I've chatted with some of you on this page, and am excited to meet all of you in the workshop. If you ever make diagrams, animation, and/or interactive explainers by hand or using digital tools, talk to me and I'm always down to build something to help you become more productive! 
+
+Because of my interests, I've dabbled in many digital tools that might qualify as "math cyberinfra," many of which were driven by my goal of integrating Penrose with them. Here are some examples:
+
+* LaTeX: I don't need to justify why LaTeX is essential infra. Because of how important it is to mathematicians, I try to make sure [Penrose integrate well with LaTeX as much as possible](https://penrose.cs.cmu.edu/docs/ref/using#export).
+* [Alloy](https://alloytools.org/): Alloy is "an open source language and analyzer for software modeling." In the past, I integrated Alloy into Penrose for generating discrete objects from first-order logic spec. More recently my team is trying the inverse: using Penrose to visualize Alloy models.
+* [Lean Theorem Prover](https://leanprover-community.github.io/): I collaborated with [Wojtek Nawrocki](https://voidma.in/) on interactive widgets in Lean 4 that uses Penrose as the diagram layout engine to visualize proofs in Lean. Now some others in the Lean community are building more widgets using Penrose as well. 
+* [Obsidian](https://obsidian.md/) is my go-to note-taking tools with pretty good extensibility. I recently started to experiment with [an Obsidian Penrose](https://github.com/wodeni/obsidian-penrose-plugin) plugin and would like to eventually publish it in the community, hopefully with some open-source support from others.
+* [CheckIt](https://checkit.clontz.org/) is a problem generation tool made by Steven Clontz. I tried out the system in its early days and attempted to use Penrose to generate diagrammatic problems (a research topic I'm interested in). Now that both Penrose and CheckIt have progressed a lot. I'm excited to explore the synergy between these two systems! 
+* [Nota](https://nota-lang.org/) is a new language for building interactive documents on the web made by [Will Crichton](https://willcrichton.net/). I'm personally very excited for all the new document languages that seek to become a richer and more accessible authoring platform. 
+* I've tried many wonderful diagramming tools for math in the past, and am generally interested in advancing digital tools for mathematical visualization. In addition to established commercial tools like GeoGebra and Desmos, many community tools came to mind such as [manim](https://github.com/3b1b/manim), [group explorer](https://nathancarter.github.io/group-explorer/index.html), [quiver](https://q.uiver.app/). I'm always happy to chat about tool design and implementation!
+    
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
 
+I'm not a math researcher or educator, so I might have a very limited understanding of mathematical knowledge. As diagramming toolsmith, I'd like to think digital tools and infra play a huge role for accumulating, organizing, and disseminating mathematical knowledge. 
+
+(I still think physical media such as the blackboard and pen/paper play unique roles in research and instruction, but am very interested in how technology can make them more powerful while maintaining the look-and-feel of physical media. For example, some of the projects from [ink and switch](https://www.inkandswitch.com/) are good examples of this type of augmentation.)
+    
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+Almost all of the tools I work on are open source and I can't live with open source platforms and tools. In addition to the reproducibility afforded by source code, I think the true value is in the community. OSS software and content give anyone on the internet the ability to repro and build on them, and I believe it's vital for advancing mathematical knowledge, or any form of knowledge for that matter. 
+    
 - What do you hope to have happen at our workshop?
 
-
+I'm excited to have a chance to introduce my work on Penrose and chat with attendants about math, diagramming, tool building, and open source! I hope to hear subject matters that you're passionate about, how you do your amazing work, and tools you'd like to see in the future!
 
 
 
