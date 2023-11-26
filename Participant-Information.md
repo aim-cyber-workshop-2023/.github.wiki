@@ -8,16 +8,35 @@ We look forward to working with everyone at the workshop! To help everyone get t
 
 Email: <Katja.Bercic@fmf.uni-lj.si>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@katjabercic](https://github.com/katjabercic)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I'm interested in the data that mathematicians produce and particularly in what is needed to make it interoperable. This includes an attempt at [collecting information about existing datasets](https://mathdb.mathhub.info) ([MathDB repo](https://github.com/MathHubInfo/MathDB)) which is due for a reboot, and a [hosting platform with a search interface](https://data.mathhub.info/) ([MathDataHub repo](https://github.com/MathHubInfo/mhd)). We've [experimented](https://github.com/katjabercic/Lean-HoG) with importing data into Lean. I think that it would be beneficial to improve the interconnectedness of the various systems. An idea for how we might support that came up at the [Dagstuhl seminar](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/23401) I coorganized with Andrej Bauer, Florian Rabe, and Nicolas Thiery - the very first draft is at [mathswitch.xyz](https://mathswitch.xyz) ([repo](https://github.com/katjabercic/mathswitch/)).
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+There have been so many great answers to this question already, so I'd like to mention an aspect that I think needs a bit more attention. 
+The role of cyberinfrastructure that most mathematicians can benefit from is that it makes finding information in the haystack of knowledge easier. 
+At the same time, finding information and making it more accessible is probably the most difficult problem related to cyberinfrastructure for mathematics. 
+I may be biased here - my two favorite test questions are "has this theorem has been proven already" and "find all datasets in mathematics".
+
+As a side note, there's a paper relevant to this question: [Big Math and the One-Brain Barrier](https://link.springer.com/article/10.1007/s00283-020-10006-0).
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+It is the kind of infrastructure that contributes towards better future infrastructure.
+
 - What do you hope to have happen at our workshop?
 
+I'm excited to learn about and from all the other projects and participants.
+I think one of the more important aspects of this workshop is the opportunity for community building - 
+especially what @christellevincent, @davidlowryduda, and @robertylewis brought up.
+
+Personally, I would appreciate feedback on the idea of a concept exchange (such as [mathswitch.xyz](https://mathswitch.xyz)) as a tool towards building a library of interconnected concepts in mathematics (a knowledge graph). 
+Several participants (at least @vcvpaiva and @florian-rabe) are more familiar with previous work on this topic than I am, and I'm looking forward to some productive discussions.
+I would be nice to make progress towards plan for a sustainable catalog of datasets in mathematics (echoing @roed314).
+Last, but not least, it would be fun to learn some Lean!
 
 
 
