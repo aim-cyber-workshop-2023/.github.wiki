@@ -712,7 +712,7 @@ GitHub username: [@eszmw](https://github.com/eszmw)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
-I am primarily interested in open educational resources. As a faculty member I used a number of tools for collaboration including Piazza and GitHub, and grading including Gradescope and WeBWorK. I lurk on the PreTeXt lists but have not found time to ramp up properly. Currently I work for MathWorks as a senior content developer building BSD-3 licensed educational materials through GitHub.
+I am primarily interested in open educational resources. As a faculty member I used a number of tools for collaboration including Piazza and GitHub, and grading including Gradescope and WeBWorK. I lurk on the PreTeXt lists but have not found time to ramp up properly. I have also been a central member of the team that built an updated set of [mathematical standards](https://mathstandards.curriculumredesign.org/) for PK-Grade 9. Currently I work for MathWorks as a senior content developer building BSD-3 licensed educational materials through GitHub.
 
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
 
