@@ -706,18 +706,25 @@ I would like to meet a lot of people who are interested in learning about theore
 
 ## Emma Smith Zbarsky 
 
-Email: <smithzbarskye@gmail.com>
+Email: <esmithzb@mathworks.com>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@eszmw](https://github.com/eszmw)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I am primarily interested in open educational resources. As a faculty member I used a number of tools for collaboration including Piazza and GitHub, and grading including Gradescope and WeBWorK. I lurk on the PreTeXt lists but have not found time to ramp up properly. Currently I work for MathWorks as a senior content developer building BSD-3 licensed educational materials through GitHub.
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+Cyberinfrastructure has a role in communication--from the basics of typesetting to the ease of animations to the challenges of broad accessibility--and learning. When the world is drowning in information, how can we build systems to help each other identify, access, and build upon the best that currently exists?  
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+Not everyone wants to dig into the details of how the digital world surrounding them works, but we need to enable and encourage enough people to do so to keep our supporting infrastructure (including the educational system) strong and our frontiers of knowledge moving outward. 
+
 - What do you hope to have happen at our workshop?
 
+I would like to learn about all of the projects you all have been involved in, share some of the work I have been doing, and look for ways to move forward together. 
 
 ## Adam Towsley
 
