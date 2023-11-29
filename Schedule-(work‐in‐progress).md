@@ -1,10 +1,9 @@
 - Monday Morning
    - Introductions
-   - David: LMFDB
-   - Christelle: LMFDB/SageMath
+   - David & Christelle: LMFDB
 - Tuesday Morning
    - Oscar Levin: PreTeXt
-   - Scott Morrison: Lean/mathlib
+   - Scott Morrison & TBA: Lean/mathlib
 - Potential Afternoon Workshops
    - Databases
    - Documents
