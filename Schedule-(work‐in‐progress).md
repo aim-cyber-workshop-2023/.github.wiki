@@ -1,17 +1,14 @@
-- Monday Morning 9-12 (databases)
+- Monday Morning
    - Introductions
    - David: LMFDB
    - Christelle: LMFDB/SageMath
-- Potential Monday Afternoon Workshops 2-5pm
+- Tuesday Morning
+   - Oscar Levin: PreTeXt
+   - Scott Morrison: Lean/mathlib
+- Potential Afternoon Workshops
    - Databases
    - Documents
    - Computational
    - Proof Assistants
    - Communications/forums
    - Gateways
-- Tuesday Morning (todo)
-   - Rob: PreTeXt
-   - Scott: Lean/mathlib
-- Other possible talks
-   - Steven: pi-Base, or Topology Atlas/science gateways
-   - Math.Stackexchange/MathOverflow
