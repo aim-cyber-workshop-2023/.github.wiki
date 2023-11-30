@@ -354,7 +354,7 @@ GitHub username: [@kedlaya](https://github.com/kedlaya)
   
 - *What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?*
 
-  While I remain firmly committed to the value of the pencil-paper-chalk model of math research, many areas of mathematics have progressed past the point where it is generally feasible for a [solitary mathematician in an attic](https://en.wikipedia.org/wiki/Andrew_Wiles) to make meaningful contributions. Further developments will depend both on tools that make it easier for individuals to access accumulated prior knowledge *and* on tools that make it easier to collaborate and share knowledge among multiple active researchers. It is clear that there will be a huge role for AI in this going forward, but there is a society-wide debate to be had about to balance the constructive and destructive aspects of AI and mathematics needs to have a place at the table for this.
+  While I remain firmly committed to the value of the pencil-paper-chalk model of math research, many areas of mathematics have progressed past the point where it is generally feasible for a [solitary mathematician in an attic](https://en.wikipedia.org/wiki/Andrew_Wiles) to make meaningful contributions. Further developments will depend both on tools that make it easier for individuals to access accumulated prior knowledge *and* on tools that make it easier to collaborate and share knowledge among multiple active researchers. It is clear that there will be a huge role for AI in this going forward, but there is a society-wide debate to be had about to balance the constructive and destructive aspects of AI and mathematics needs to have a place at the table for this; demonstrating the ability of LLMs to generate *verified* and *independently verifiable* mathematical arguments might serve as a model for how to build guardrails into the technology.
 
 - *What do you feel is the value of open-source specifically in advancing mathematical knowledge?*
 
@@ -362,7 +362,7 @@ GitHub username: [@kedlaya](https://github.com/kedlaya)
 
 - *What do you hope to have happen at our workshop?*
 
-   - I hope to learn about other tools that might be useful in my own work, and to share ideas that might be useful in other projects.
+   - I hope to learn about other tools that might be useful in my own work, and to share ideas that might be useful in other projects. In particular I'd like to see us make as long a list as possible of what is included in the phrase "open cyberinfrastructure for mathematics"
    - I'm currently involved with high-level [AMS](ams.org/) governance, particularly in publications (and right now, the role of AI in same). If you think AMS needs to be playing a role in advancing open cyberinfrastructure, tell me more!
    - +1 to what @christellevincent said.
    
