@@ -705,6 +705,13 @@ Open-source knowledge is vital in spurring innovation, and in developing new too
 I would like to meet a lot of people who are interested in learning about theorem provers and find even more who are interested in teaching me more about them! Specifically, I would like to help people familiarize themselves with Lean4 or Coq (although I am a little rusty there), but would more than love to have someone help me work with Agda (which admittedly I have found difficult). In short, I want to find people who want to formalize mathematics and make connections!
 
 
+
+
+
+
+
+
+
 ## Emma Smith Zbarsky 
 
 Email: <esmithzb@mathworks.com>
@@ -727,6 +734,31 @@ Not everyone wants to dig into the details of how the digital world surrounding 
 
 I would like to learn about all of the projects you all have been involved in, share some of the work I have been doing, and look for ways to move forward together. 
 
+
+
+
+
+
+## Ben Spitz
+
+Email: <benspitz@math.ucla.edu>
+
+GitHub username: [@YourUsernameHere](https://github.com/YourUsernameHere)
+
+- Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
+
+- What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+- What do you feel is the value of open-source specifically in advancing mathematical knowledge?
+
+- What do you hope to have happen at our workshop?
+
+
+
+
+
+
+
 ## Adam Towsley
 
 Email: <adtsma@rit.edu>
@@ -748,6 +780,12 @@ Open-source tools keep the means of research accessible to everyone. It also all
 - What do you hope to have happen at our workshop?
 
 I hope to learn about funding sources for new projects and about best practices for online computation and data storage. 
+
+
+
+
+
+
 
 
 ## Christelle Vincent
