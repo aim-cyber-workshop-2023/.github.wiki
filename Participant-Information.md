@@ -743,17 +743,23 @@ I would like to learn about all of the projects you all have been involved in, s
 
 Email: <benspitz@math.ucla.edu>
 
-GitHub username: [@YourUsernameHere](https://github.com/YourUsernameHere)
+GitHub username: [@diracdeltafunk](https://github.com/diracdeltafunk)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
+I recently published https://smallcats.info, a database of finite categories.
+
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
+
+As we move into an era in which extraordinary computational ability is available to everyone, it will benefit all mathematicians to have access to powerful cyberinfrastructure. This is now commonly accepted for things like computer algebra software, and I believe that (very soon) other forms of cyberinfrastructure (e.g. databases and DSLs) will come to be seen as essential equipment in a mathematician's toolkit.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+A calculator is a powerful tool for math research, but even more powerful is a computer -- extensible and programmable computation is crucial, since mathematics research requires creativity and originality. The best mathematics builds on previous work, and so it is likewise crucial to have computational resources which allow for easy and free and libre sharing of ideas, information, and tools.
+
 - What do you hope to have happen at our workshop?
 
-
+I'm hoping to meet new collaborators and learn from experts how I can improve my projects!
 
 
 
