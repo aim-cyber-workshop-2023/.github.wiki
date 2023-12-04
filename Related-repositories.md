@@ -5,6 +5,7 @@ Share a link to your GitHub repo or organization or project or cool thing that y
 - [PreTeXt](https://github.com/PreTeXtBook/)
     - Semantic XML language for describing scholarly documents
 - [LMFDB](https://github.com/LMFDB)
+    - Database of objects in the Langlands program: L-functions, modular forms, elliptic curve, number fields, p-adic fields...
 - [pi-Base](https://github.com/pi-base)
     - Database of topological spaces, properties, and theorems, with automated deduction
 - [SageMath](https://github.com/sagemath)
@@ -14,3 +15,5 @@ Share a link to your GitHub repo or organization or project or cool thing that y
   - [The leanprover-community website](https://leanprover-community.github.io/)
 - [Software Carpentry](https://software-carpentry.org) - workshops and materials for basic computer skills for research. Combines well with a workshop on software tools for mathematics; the following may be of some use: [a stub GitHub organization](https://github.com/software-tools-for-mathematics), workshops in 2018 in [Mexico](https://matmor.unam.mx/software-tools-math/) and [Slovenia](https://stm.famnit.upr.si/).
 - On [Being Glue](https://noidea.dog/glue) and glue work – "... If you stop doing those things, the team won't be as successful. But now someone's suggesting that you might be happier in a less technical role. If this describes you, congratulations: you're the glue. If it's not, have you thought about who is filling this role on your team?"
+- [Typst](https://typst.app)
+    - a new language, aiming to replace latex
