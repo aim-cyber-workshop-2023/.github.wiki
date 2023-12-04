@@ -13,7 +13,10 @@ Share a link to your GitHub repo or organization or project or cool thing that y
   - [mathlib4](https://github.com/leanprover-community/mathlib4), the mathematics library
   - [lean4](https://github.com/leanprover/lean4), the system itself
   - [The leanprover-community website](https://leanprover-community.github.io/)
+  - [moogle](https://www.moogle.ai/) Search for theorems
 - [Software Carpentry](https://software-carpentry.org) - workshops and materials for basic computer skills for research. Combines well with a workshop on software tools for mathematics; the following may be of some use: [a stub GitHub organization](https://github.com/software-tools-for-mathematics), workshops in 2018 in [Mexico](https://matmor.unam.mx/software-tools-math/) and [Slovenia](https://stm.famnit.upr.si/).
 - On [Being Glue](https://noidea.dog/glue) and glue work – "... If you stop doing those things, the team won't be as successful. But now someone's suggesting that you might be happier in a less technical role. If this describes you, congratulations: you're the glue. If it's not, have you thought about who is filling this role on your team?"
 - [Typst](https://typst.app)
     - a new language, aiming to replace latex
+- [researchseminars](https://researchseminars.org)
+    - Online index of research-level seminars and conferences (many online themselves)
