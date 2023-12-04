@@ -123,11 +123,16 @@ I have developed code for SageMath, Magma, LMFDB, and researchseminars.org, as w
 
 - What do you feel is the role of cyberinfrastructure in advancing mathematical knowledge?
 
-
+To deliver and bolster hands-on experiences with mathematical concepts, promoting a deeper understanding and broadening their accessibility.
 
 - What do you feel is the value of open-source specifically in advancing mathematical knowledge?
 
+Transparency, trust, reliability, reproducibility, accessibility, customization, and flexibility.
+
 - What do you hope to have happen at our workshop?
+
+To stumble upon some unexpected insights and not answer any more open-ended questions via text.
+
 
 
 
