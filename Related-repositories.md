@@ -1,7 +1,4 @@
-Any repositories we create as part of the workshop will live at
-<https://github.com/orgs/aim-cyber-workshop-2023/repositories>.
-
-## Other related repositories/organizations
+Share a link to your GitHub repo or organization that you've brought up during the workshop below:
 
 - [PreTeXt](https://github.com/PreTeXtBook/)
 - [LMFDB](https://github.com/LMFDB)
