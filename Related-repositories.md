@@ -1,3 +1,5 @@
+## Related repositories and other useful links
+
 Share a link to your GitHub repo or organization or project or cool thing that you've brought up during the workshop below:
 
 - [PreTeXt](https://github.com/PreTeXtBook/)
