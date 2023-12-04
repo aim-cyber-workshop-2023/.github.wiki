@@ -4,4 +4,6 @@ Share a link to your GitHub repo or organization or project or cool thing that y
 - [LMFDB](https://github.com/LMFDB)
 - [pi-Base](https://github.com/pi-base)
 - [SageMath](https://github.com/sagemath)
-- [mathlib4](https://github.com/leanprover-community/mathlib4)
+- Lean repositories:
+  - [mathlib4](https://github.com/leanprover-community/mathlib4), the mathematics library
+  - [lean4](https://github.com/leanprover/lean4), the system itself
