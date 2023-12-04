@@ -12,4 +12,4 @@ Share a link to your GitHub repo or organization or project or cool thing that y
   - [mathlib4](https://github.com/leanprover-community/mathlib4), the mathematics library
   - [lean4](https://github.com/leanprover/lean4), the system itself
   - [The leanprover-community website](https://leanprover-community.github.io/)
--[Software Carpentry](https://software-carpentry.org) - workshops and materials for basic computer skills for research. Combines well with a workshop on software tools for mathematics; the following may be of some use: [a stub GitHub organization](https://github.com/software-tools-for-mathematics), workshops in 2018 in [Mexico](https://matmor.unam.mx/software-tools-math/) and [Slovenia](https://stm.famnit.upr.si/).
+- [Software Carpentry](https://software-carpentry.org) - workshops and materials for basic computer skills for research. Combines well with a workshop on software tools for mathematics; the following may be of some use: [a stub GitHub organization](https://github.com/software-tools-for-mathematics), workshops in 2018 in [Mexico](https://matmor.unam.mx/software-tools-math/) and [Slovenia](https://stm.famnit.upr.si/).
