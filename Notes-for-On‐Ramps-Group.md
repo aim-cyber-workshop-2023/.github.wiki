@@ -37,3 +37,4 @@ Which addresses the issue of credibility, and rewards.
 --Documentation
 ----How do you discover how these things work
 ----How do you create nice discoverable things?
+--Better tools for sharing/for collaboration
