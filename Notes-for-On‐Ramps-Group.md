@@ -43,3 +43,5 @@ Which addresses the issue of credibility, and rewards.
 Goals: 
 Strategy Doc for organizing principles with examples. 
 
+Mathematics research community, 
+Create an AIM Research Committee. 
