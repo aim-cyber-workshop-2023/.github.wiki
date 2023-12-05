@@ -44,4 +44,5 @@ Goals:
 Strategy Doc for organizing principles with examples. 
 
 Mathematics research community, 
-Create an AIM Research Committee. 
+Create an AIM Research Committee.
+
