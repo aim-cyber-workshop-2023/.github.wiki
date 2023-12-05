@@ -1,0 +1,39 @@
+Who are the people we are aiming to discover with the on-ramp? 
+--Students who are deciding on their career path
+----curious students 
+----motivated students who know what they want
+--Professionals
+ 
+Why Computers/ Why Compute:
+--Results are verifiable, correct, and formal 
+--Quick access to abundant information 
+--Access to humans (coordination and collaboration)
+----Quick free feedback from peers, instructors, and computers themselves
+--Improve teaching capabilities
+----Ensure student success by transference of skills 
+-- Computational Power, HPC, some problems need high computing power to be solved
+-- Resolve Inefficiency 
+
+Anchors:
+If you have these purposes, what makes it enough, what stops you?
+--No one googles "sociotechnical math infrastructure," it is hard to discover the community 
+--Language barriers 
+--Computing skills 
+--Technical expertise required
+----Investment of Time
+--Lack of credit, external motivation, or rewards
+--No obvious community in professional circles 
+--Prior ability, "you just need to do [this thing]"
+--The career arc is non-obvious 
+
+Engines: 
+--"Make it easier" 
+--Explorations environments that "just work," and that are accessible, and consistently there.  
+--Gateways/Portals (possibly databases for open-source resources)
+--Certification/Leveling, laid out system to improve skills, show skills, or understand the wants of those looking for people
+----Industry: Certificates
+----Education: Inquiry-based learning, new coursework, "ready to go" coursework 
+Which addresses the issue of credibility, and rewards.
+--Documentation
+----How do you discover how these things work
+----How do you create nice discoverable things?
