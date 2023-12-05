@@ -12,7 +12,7 @@ Share a link to your GitHub repo or organization or project or cool thing that y
 ### Documents
 
 - [PreTeXt](https://github.com/PreTeXtBook/)
-    - Semantic XML language for describing scholarly documents
+    - XML language for semantically describing scholarly documents
 - [Typst](https://typst.app)
     - a new language, aiming to replace latex
 
