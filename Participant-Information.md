@@ -826,7 +826,7 @@ I hope that significant thought and care will be given to how we can ensure that
 
 Email: <yengull@wfu.edu>
 
-GitHub username: [@YourUserName](https://github.com/YourUserName)
+GitHub username: [@lyengulalp](https://github.com/lyengulalp)
 
 - Provide a brief description of your engagement in math cyberinfrastructure - this might include using or contributing to next-generation documents, databases, proof assistants, computational tools, forums (e.g. MathOverflow), and so on.
 
