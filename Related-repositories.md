@@ -41,11 +41,11 @@ Share a link to your GitHub repo or organization or project or cool thing that y
 - [Topology Atlas](https://at.yorku.ca/) (now down?)
     - Now-defunct [science gateway](https://en.wikipedia.org/wiki/Science_gateway) for topology
     - Wayback machine: https://web.archive.org/web/20231108140012/https://at.yorku.ca/
-- [GitHub for Mathematicians](https://g4m.clontz.org/frontmatter.html)
-    - WIP PreTeXt book introducing math faculty to GitHub (written for JMM 2024 minicourse)
 
 ### Miscellaneous
 
 - [Software Carpentry](https://software-carpentry.org) - workshops and materials for basic computer skills for research. Combines well with a workshop on software tools for mathematics; the following may be of some use: [a stub GitHub organization](https://github.com/software-tools-for-mathematics), workshops in 2018 in [Mexico](https://matmor.unam.mx/software-tools-math/) and [Slovenia](https://stm.famnit.upr.si/).
+- [GitHub for Mathematicians](https://g4m.clontz.org/frontmatter.html)
+    - WIP PreTeXt book introducing math faculty to GitHub (written for JMM 2024 minicourse)
 - On [Being Glue](https://noidea.dog/glue) and glue work – "... If you stop doing those things, the team won't be as successful. But now someone's suggesting that you might be happier in a less technical role. If this describes you, congratulations: you're the glue. If it's not, have you thought about who is filling this role on your team?"
 - [Imaginary](https://www.imaginary.org) - visual (open) mathematics: images, videos, programs and more (can be used for exhibitions).
