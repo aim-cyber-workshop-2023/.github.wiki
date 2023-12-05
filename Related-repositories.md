@@ -40,6 +40,8 @@ Share a link to your GitHub repo or organization or project or cool thing that y
 - [Topology Atlas](https://at.yorku.ca/) (now down?)
     - Now-defunct [science gateway](https://en.wikipedia.org/wiki/Science_gateway) for topology
     - Wayback machine: https://web.archive.org/web/20231108140012/https://at.yorku.ca/
+- [GitHub for Mathematicians](https://g4m.clontz.org/frontmatter.html)
+    - WIP PreTeXt book introducing math faculty to GitHub (written for JMM 2024 minicourse)
 
 ### Miscellaneous
 
