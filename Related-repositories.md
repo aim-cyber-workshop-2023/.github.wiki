@@ -23,6 +23,8 @@ Share a link to your GitHub repo or organization or project or cool thing that y
   - [lean4](https://github.com/leanprover/lean4), the system itself
   - [The leanprover-community website](https://leanprover-community.github.io/)
   - [moogle](https://www.moogle.ai/) Search for theorems
+- Lean Advent of Code solutions
+  - [James'](https://github.com/jamesdabbs/advent-2023)
 
 ### Computer Algebra Systems
 
