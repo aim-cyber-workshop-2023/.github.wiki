@@ -42,3 +42,4 @@ Which addresses the issue of credibility, and rewards.
 
 Goals: 
 Strategy Doc for organizing principles with examples. 
+
