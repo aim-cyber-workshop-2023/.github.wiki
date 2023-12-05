@@ -30,6 +30,7 @@ Engines:
 --"Make it easier" 
 --Explorations environments that "just work," and that are accessible, and consistently there.  
 --Gateways/Portals (possibly databases for open-source resources)
+----for content and community 
 --Certification/Leveling, laid out system to improve skills, show skills, or understand the wants of those looking for people
 ----Industry: Certificates
 ----Education: Inquiry-based learning, new coursework, "ready to go" coursework 
@@ -38,3 +39,6 @@ Which addresses the issue of credibility, and rewards.
 ----How do you discover how these things work
 ----How do you create nice discoverable things?
 --Better tools for sharing/for collaboration
+
+Goals: 
+Strategy Doc for organizing principles with examples. 
