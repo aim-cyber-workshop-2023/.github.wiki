@@ -1,6 +1,8 @@
 Beginning with Checkit. 
 - Based on learning outcomes (which can be referenced)
 
+To connect courses there needs to be connections between the learning objectives of courses. 
+- Is there a database of these things?
 
 
 https://jaredholshouser.github.io/collegealgebra/#/bank/AL1/1/
