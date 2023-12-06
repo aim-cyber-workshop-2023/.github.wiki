@@ -63,7 +63,7 @@ Write-Up
 - On-ramp to what?
 - What is its Name?
 - Who is its sponsor?
-- Zulip Link
+- Create a Zulip Link.
 - What are in founding principles and values? 
 - What is the system of governance?
-- Acknowledgment of necessary features to create a long-term project   
+- Create an acknowledgment of necessary features to create a long-term project.  
