@@ -58,3 +58,12 @@ Strategy Doc for organizing principles with examples.
 - a way to onramp-  have a homepage, and have relevant examples information
 - decide on governance and foundational principles.
 - "Community for Communities"
+
+Write-Up
+- On-ramp to what?
+- What is its Name?
+- Who is its sponsor?
+- Zulip Link
+- What are in founding principles and values? 
+- What is the system of governance?
+- Acknowledgment of necessary features to create a long-term project   
