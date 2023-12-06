@@ -32,7 +32,7 @@ Share a link to your GitHub repo or organization or project or cool thing that y
   - [Repository for the user interface](https://github.com/lurchmath/lurchmath)
   - [Repository for the deductive engine](https://github.com/lurchmath/lde) (latest work happening on [this branch](https://github.com/lurchmath/lde/tree/compact-validation-test))
   - Contacts: See Nathan Carter, Ken Monks on [the participant info list](https://github.com/aim-cyber-workshop-2023/.github/wiki/Participant-Information)
-- MMT (Florian Rabe): [homepage] (https://uniformal.github.io/)
+- MMT (Florian Rabe): [homepage](https://uniformal.github.io/)
   Logical frameworks, ontology languages for math, rapid prototyping for mathematical/logical languages
 
 ### Computer Algebra Systems
