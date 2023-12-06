@@ -28,4 +28,5 @@ Need kinds of dependencies
 Include tagged exercises along with objectives.
 
 How should we capture different levels of understanding?
-- Many levels exist to each concept.
+- Many levels exist for each concept.
+- Maybe it can be subverted by the learning objective itself
