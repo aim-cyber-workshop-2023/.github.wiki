@@ -17,7 +17,7 @@ How to build an example:
 ### Structure 
 
 Need a node naming convention
-- HERE
+- Course Level, Book, Chapter, example, abbreviation for objective
 
 Need kinds of dependencies
 - Needed
