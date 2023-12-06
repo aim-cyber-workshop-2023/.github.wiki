@@ -12,5 +12,5 @@ https://jaredholshouser.github.io/collegealgebra/#/bank/AL1/1/
 https://github.com/JaredHolshouser/collegealgebra is the repo
 
 How to build an example: 
-- We will start with []
+- We will start with an example in Calculus.
 
