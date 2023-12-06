@@ -51,3 +51,4 @@ validity--sponsor,
 a name--TBD, 
 a way to onramp-- have a homepage, and have relevant examples information
 decide on governance and foundational principles.
+"Community for Communities"
