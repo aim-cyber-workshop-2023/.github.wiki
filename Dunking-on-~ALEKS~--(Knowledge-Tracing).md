@@ -21,3 +21,4 @@ Need kinds of dependencies
 - Needed
 - Possible 
 - Bidirectional 
+- Indirect
