@@ -39,6 +39,7 @@ Engines:
 - Certification/Leveling, laid out system to improve skills, show skills, or understand the wants of those looking for people
     - Industry: Certificates
     - Education: Inquiry-based learning, new coursework, "ready to go" coursework 
+    - Citable artifacts
 Which addresses the issue of credibility, and rewards.
 - Documentation
     - How do you discover how these things work
