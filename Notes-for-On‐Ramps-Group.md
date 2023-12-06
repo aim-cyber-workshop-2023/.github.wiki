@@ -46,3 +46,4 @@ Strategy Doc for organizing principles with examples.
 Mathematics research community, 
 Create an AIM Research Committee.
 Building communication through Zulip.
+Needs community--zulip, vaidity--sponsor, a name--TBD, a way to onramp-- have a homepage.
