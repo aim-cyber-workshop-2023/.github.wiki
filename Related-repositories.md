@@ -42,6 +42,8 @@ Share a link to your GitHub repo or organization or project or cool thing that y
 - [Topology Atlas](https://at.yorku.ca/) (now down?)
     - Now-defunct [science gateway](https://en.wikipedia.org/wiki/Science_gateway) for topology
     - Wayback machine: https://web.archive.org/web/20231108140012/https://at.yorku.ca/
+- [psetpartners](https://psetpartners-test.mit.edu/) src at [AndrewVSutherland/psetpartners](https://github.com/AndrewVSutherland/psetpartners)
+    - System for helping students to find others for homework groups.  Currently for MIT only, but could be adapted.
 
 ### Miscellaneous
 
