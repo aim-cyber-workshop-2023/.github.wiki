@@ -14,3 +14,7 @@
     - [wiki](https://github.com/aim-cyber-workshop-2023/.github/wiki/Notes-for-On%E2%80%90Ramps-Group)
 - Knowledge tracing
     - notes?
+
+## Wed afternoon
+
+todo
