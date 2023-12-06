@@ -22,3 +22,5 @@ Need kinds of dependencies
 - Possible 
 - Bidirectional 
 - Indirect
+
+Include tagged exercises along with objectives.
