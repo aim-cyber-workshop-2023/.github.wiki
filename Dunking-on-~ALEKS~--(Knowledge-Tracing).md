@@ -9,3 +9,5 @@ To connect courses there needs to be connections between the learning objectives
 https://jaredholshouser.github.io/collegealgebra/#/bank/AL1/1/
 
 https://github.com/JaredHolshouser/collegealgebra is the repo
+
+Here is a folder from the grading conference: https://drive.google.com/drive/folders/1GNSqfOb0LZS6BeAuc1tqPDZWKkPk11KT?usp=drive_link
