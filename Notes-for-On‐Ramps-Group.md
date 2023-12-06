@@ -49,5 +49,5 @@ Building communication through Zulip.
 Needs community--zulip, 
 validity--sponsor, 
 a name--TBD, 
-a way to onramp-- have a homepage,
-decide on governance.
+a way to onramp-- have a homepage, and have relevant examples information
+decide on governance and foundational principles.
