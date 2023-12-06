@@ -28,6 +28,10 @@ Share a link to your GitHub repo or organization or project or cool thing that y
   - [discussion thread on resource](https://github.com/orgs/aim-cyber-workshop-2023/discussions/5)
 - Lean Advent of Code solutions
   - [James'](https://github.com/jamesdabbs/advent-2023)
+- Lurch stuff
+  - [Repository for the user interface](https://github.com/lurchmath/lurchmath)
+  - [Repository for the deductive engine](https://github.com/lurchmath/lde) (latest work happening on [this branch](https://github.com/lurchmath/lde/tree/compact-validation-test))
+  - Contacts: See Nathan Carter, Ken Monks on [the participant info list](https://github.com/aim-cyber-workshop-2023/.github/wiki/Participant-Information)
 
 ### Computer Algebra Systems
 
