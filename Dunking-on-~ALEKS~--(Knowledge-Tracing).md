@@ -26,3 +26,6 @@ Need kinds of dependencies
 - Indirect
 
 Include tagged exercises along with objectives.
+
+How should we capture different levels of understanding?
+- Many levels exist to each concept.
