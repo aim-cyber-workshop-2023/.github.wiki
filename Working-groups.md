@@ -17,4 +17,65 @@
 
 ## Wed afternoon
 
-todo
+## Database of Databases
+
+- Adam Towsley
+- Benjamin Hutz
+- Katja Bercic
+- Ben Spitz
+- David Lowry-Duda
+- David Roe
+
+out here
+
+## Formal Math <-> CAS
+
+- Kim Morrison
+- Edgar Costa
+- Florian Rabe
+- Robert Y. Lewis
+
+breakout 1
+
+## Canon/alignment
+
+- Valeria de Paiva
+- Deyan Ginev
+- Sam Schiavone
+
+breakout 5
+
+## Database of visualizations
+
+- Wode "Nimo" Ni
+- Tom Edgar
+- Håvard Damm-Johnsen
+
+breakout 3
+
+## On-ramps
+
+- Steven Clontz
+- Christelle Vincent
+- James Dabbs
+- Kiran Kedlaya
+
+breakout 2
+
+## Knowledge tracing
+
+- Jim Fowler
+- Eddie Fuller
+- Brandon Sisler
+- Emma Smith Zbarsky
+- Lynne Yengulalp
+
+breakout 4
+
+## Lurching forward with Lurch dev
+
+- Oscar Levin
+- Nathan Carter
+- Ken Monks
+
+family room
