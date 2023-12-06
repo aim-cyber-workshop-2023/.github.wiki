@@ -4,7 +4,7 @@ Beginning with Checkit.
 To connect courses there needs to be connections between the learning objectives of courses. 
 - Is there a database of these things?
 - Every learning objective needs a homepage!
-
+[LINK IT HERE]
 
 https://jaredholshouser.github.io/collegealgebra/#/bank/AL1/1/
 
