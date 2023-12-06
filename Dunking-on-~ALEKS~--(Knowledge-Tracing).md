@@ -14,6 +14,8 @@ https://github.com/JaredHolshouser/collegealgebra is the repo
 How to build an example: 
 - We will start with an example in Calculus.
 
+### Structure 
+
 Need a node naming convention
 - HERE
 
