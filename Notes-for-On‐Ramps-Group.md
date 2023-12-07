@@ -68,3 +68,63 @@ Write-Up
 - What are in founding principles and values? 
 - What is the system of governance?
 - Create an acknowledgment of necessary features to create a long-term project.  
+
+
+---
+
+## Need: Visibility
+
+- Concrete
+- Discoverable
+
+### Strategies
+
+- Branding 
+- Gateways 
+- Publications
+
+### Tactics
+- Pick a name 
+- Website 
+- Zulip 
+- AMS Notices Paper 
+- Database of Databases
+- Cross-indexing
+
+## Need: Approachability
+
+- Inviting
+- Low-overhead
+
+### Strategies
+
+- Community Values
+- Reasonable defaults
+    - lowers congitive load & friction 
+- Feedback loops
+    - technical & human 
+
+### Tactics
+
+- First draft of community values 
+- Representation at professional meetings 
+- Zoom office hours 
+- FAQs  
+
+
+## Need: Sustainability
+- Career 
+- Maintenance 
+- Continuity
+
+### Strategies
+
+- Governance 
+- Funding 
+- Certifications 
+- Sponsors/Partners
+
+### Tactics
+- Migrate pi-Base (and other?) projects to shared infrastructure 
+- Create playbook for launching MathResearchSoftware community 
+- Apply to Lurch (and other!) projects
