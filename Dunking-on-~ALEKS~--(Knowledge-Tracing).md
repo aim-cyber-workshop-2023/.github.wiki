@@ -24,12 +24,12 @@ Need kinds of dependencies
 - Possible 
 - Bidirectional 
 - Indirect
+Need profile photos for every objective
 
 ### View
 Some nodes should be weighted more strongly so that we have important backlinks and do not get overwhelmed.
 Levels that reveal connections. More connections reveal paths at higher levels.
 Include tagged exercises along with objectives.
-
 
 ### Assessment 
  
