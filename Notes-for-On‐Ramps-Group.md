@@ -1,3 +1,7 @@
+Doc link: https://docs.google.com/document/d/1IXm0jq_Lu4WhXvdJpglykR-aUO7PPLGerlz_VQDLJpk/edit?usp=sharing
+
+
+
 Brainstorming on drivers, drags, frictions, engines:
 
 ![Brainstorm](https://github.com/aim-cyber-workshop-2023/.github/assets/1079270/6ae32e76-78dd-498a-ad85-8612795725cc)
