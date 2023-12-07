@@ -29,6 +29,7 @@ Need kinds of dependencies
 Should the dependencies have dependencies?
 
 How should we balance alternative, but sufficient learning objectives?
+Solution: Intermediary nodes between dependent concepts (learning objectives)
 
 Need profile photos for every objective
 
