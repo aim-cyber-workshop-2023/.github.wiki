@@ -79,3 +79,60 @@ breakout 4
 - Ken Monks
 
 family room
+
+
+## Thurs afternoon
+
+## Database of Databases
+
+- Benjamin Hutz
+- Ben Spitz
+- Katja Bercic
+- Adam Towsley
+- David Roe
+- Edgar Costa
+
+breakout 2
+
+## Drafting community values
+
+- Steven Clontz
+- Kiran Kedlaya
+- Christelle Vincent
+
+breakout 5
+
+## Knowledge tracing
+
+- Jim Fowler
+- Oscar Levin
+- Emma Smith Zbarsky
+- Lynne Yengulalp
+- Eddie Fuller
+
+breakout 4
+
+## Education proof tech
+
+- Ken Monks
+- Brandon Sisler
+- Nathan Carter
+
+breakout 3
+
+## Math in 2123ish
+
+- James Dabbs
+- Håvard Damm-Johnsen
+- Tom Edgar
+- David Farmer
+- Deyan Ginev
+- Robert Y. Lewis
+- David Lowry-Duda
+- Kim Morrison
+- Wode "Nimo" Ni
+- Florian Rabe
+- Sam Schiavone
+
+out here
+
