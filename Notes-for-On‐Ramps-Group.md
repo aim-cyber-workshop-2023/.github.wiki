@@ -13,6 +13,14 @@ Who are the people we are aiming to discover with the on-ramp?
     - curious students 
     - motivated students who know what they want
 - Professionals
+
+Put another way, these pepole are:
+
+- Engineers
+- Learners
+- Educators
+- Advocates
+- Researchers
  
 Why Computers/ Why Compute:
 
