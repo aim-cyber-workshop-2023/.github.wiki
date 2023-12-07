@@ -47,3 +47,6 @@ How should we capture different levels of understanding?
 What problems should relate to what concepts, how should we design relevant problems? 
 
 https://github.com/CuratedCourses/standards is an example from CuratedCourses, using GitHub and YAML.
+
+Here are some scraped calculus 1 outcomes: 
+https://gist.github.com/kisonecat/0273d1c935fbced671f2f701cff43cf0
