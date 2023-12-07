@@ -54,6 +54,9 @@ https://gist.github.com/kisonecat/0273d1c935fbced671f2f701cff43cf0
 And some for college algebra:
 https://gist.github.com/eszmw/cb909bcf5808d50aa68a9f3fabe4f7bd
 
+Here's the rest of the outcomes from the grading-conference with snake_case ids:
+https://github.com/CuratedCourses/standards/tree/master/scraped-outcomes
+
 IUSE DCL
 
 - 
