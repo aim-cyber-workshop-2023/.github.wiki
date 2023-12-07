@@ -51,6 +51,9 @@ https://github.com/CuratedCourses/standards is an example from CuratedCourses, u
 Here are some scraped calculus 1 outcomes: 
 https://gist.github.com/kisonecat/0273d1c935fbced671f2f701cff43cf0
 
+And some for college algebra:
+https://gist.github.com/eszmw/cb909bcf5808d50aa68a9f3fabe4f7bd
+
 IUSE DCL
 
 - 
