@@ -26,6 +26,8 @@ Need kinds of dependencies
 - Possible 
 - Bidirectional 
 - Indirect
+Should the dependencies have dependencies 
+
 Need profile photos for every objective
 
 ### View
