@@ -1,10 +1,10 @@
 Brainstorming on drivers, drags, frictions, engines:
 
-![IMG_5086](https://github.com/aim-cyber-workshop-2023/.github/assets/1079270/de69f416-ff53-4154-b769-16030f7aace7)
+![Brainstorm](https://github.com/aim-cyber-workshop-2023/.github/assets/1079270/6ae32e76-78dd-498a-ad85-8612795725cc)
 
 Structuring high-level problem space – foundational goals, areas of strategic focus, tactical activities we can do ~now.
 
-![IMG_5085](https://github.com/aim-cyber-workshop-2023/.github/assets/1079270/6ae32e76-78dd-498a-ad85-8612795725cc)
+![Problem space mind-map](https://github.com/aim-cyber-workshop-2023/.github/assets/1079270/de69f416-ff53-4154-b769-16030f7aace7)
 
 Who are the people we are aiming to discover with the on-ramp? 
 
