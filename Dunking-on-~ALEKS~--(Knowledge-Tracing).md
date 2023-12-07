@@ -34,3 +34,5 @@ Include tagged exercises along with objectives.
 How should we capture different levels of understanding?
 - Many levels exist for each concept.
 - Maybe it can be subverted by the learning objective itself
+
+https://github.com/CuratedCourses/standards is an example from CuratedCourses, using GitHub and YAML.
