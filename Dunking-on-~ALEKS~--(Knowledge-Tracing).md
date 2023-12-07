@@ -26,7 +26,9 @@ Need kinds of dependencies
 - Possible 
 - Bidirectional 
 - Indirect
-Should the dependencies have dependencies 
+Should the dependencies have dependencies?
+
+How should we balance alternative, but sufficient learning objectives?
 
 Need profile photos for every objective
 
