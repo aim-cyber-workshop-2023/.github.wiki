@@ -25,14 +25,18 @@ Need kinds of dependencies
 - Bidirectional 
 - Indirect
 
+### View
 Some nodes should be weighted more strongly so that we have important backlinks and do not get overwhelmed.
-
 Levels that reveal connections. More connections reveal paths at higher levels.
- 
 Include tagged exercises along with objectives.
 
+
+### Assessment 
+ 
 How should we capture different levels of understanding?
 - Many levels exist for each concept.
 - Maybe it can be subverted by the learning objective itself
+
+What problems should relate to what concepts, how should we design relevant problems? 
 
 https://github.com/CuratedCourses/standards is an example from CuratedCourses, using GitHub and YAML.
