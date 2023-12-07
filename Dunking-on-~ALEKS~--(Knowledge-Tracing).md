@@ -50,3 +50,8 @@ https://github.com/CuratedCourses/standards is an example from CuratedCourses, u
 
 Here are some scraped calculus 1 outcomes: 
 https://gist.github.com/kisonecat/0273d1c935fbced671f2f701cff43cf0
+
+IUSE DCL
+
+- 
+ https://www.nsf.gov/pubs/2024/nsf24026/nsf24026.jsp?WT.mc_ev=click&WT.mc_id=&utm_medium=email&utm_source=govdelivery
