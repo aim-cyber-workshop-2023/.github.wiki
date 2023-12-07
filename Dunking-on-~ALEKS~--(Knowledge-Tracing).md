@@ -16,6 +16,8 @@ How to build an example:
 
 ### Structure 
 
+Sort options by math area
+
 Need a node naming convention
 - Course Level, Book, Chapter, example, abbreviation for objective
 
