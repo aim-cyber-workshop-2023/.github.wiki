@@ -6,3 +6,20 @@
 - We provide opportunities for professional development at all career stages and particularly welcome and support new contributors.
 - Our community is open to everyone. We promote, encourage, and improve diversity in our ecosystem by maintaining an inclusive environment that treats all members equitably.
 
+---
+
+## Steering Committee 
+
+- Katja Bercic
+- Steven Clontz
+- James Dabbs
+- David Lowry-Duda
+- Christelle Vincent
+
+### Charge
+
+1. Finalize our organization's princples
+2. Coordinate upcoming events: JMM, CICM
+3. Propose future meetings of our community at e.g. ICERM
+4. Manage web presence, including Zulip, website, mailing list...
+5. Formalize our long-term organization by 2025
