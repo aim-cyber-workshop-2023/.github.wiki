@@ -14,6 +14,8 @@
     - [wiki](https://github.com/aim-cyber-workshop-2023/.github/wiki/Notes-for-On%E2%80%90Ramps-Group)
 - Knowledge tracing
     - notes?
+- Math in 2123
+    - [notes](https://github.com/orgs/aim-cyber-workshop-2023/discussions/17)
 
 ## Wed afternoon
 
