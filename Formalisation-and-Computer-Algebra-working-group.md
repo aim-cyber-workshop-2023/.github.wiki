@@ -24,3 +24,8 @@ It would be great to have "header files" that are machine readable in Lean, to a
 After implementation and verification, we want to be able to invoke the new algorithm in the original CAS. We haven't explored this in detail yet, but some ideas:
 * Compile the Lean algorithm to a binary, and invoke that directly from the CAS. (But how to make sure that Lean's invocation of the lower level algorithm doesn't spin up a second copy of the CAS system?)
 * Compile the Lean algorithm to Python / C / etc, using a process that "cancels" our wrapper around the call to the lower level algorithm, and then incorporate this into the source of the CAS, merely linking to the Lean source code and verification.
+
+## Mathlib pull requests
+
+* Preparation for the `@[csimp]` attribute allowing fast modular exponentation: https://github.com/leanprover-community/mathlib4/pull/8884
+* Exponentiation by repeated squaring at runtime in all Mathlib monoids: https://github.com/leanprover-community/mathlib4/pull/8885
