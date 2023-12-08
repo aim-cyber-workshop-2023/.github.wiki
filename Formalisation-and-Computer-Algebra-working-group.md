@@ -29,3 +29,18 @@ After implementation and verification, we want to be able to invoke the new algo
 
 * Preparation for the `@[csimp]` attribute allowing fast modular exponentation: https://github.com/leanprover-community/mathlib4/pull/8884
 * Exponentiation by repeated squaring at runtime in all Mathlib monoids: https://github.com/leanprover-community/mathlib4/pull/8885
+
+## Adding a CAS Tool to Lurch
+
+As a separate but related example, there is also now a implementation of a prototype for a CAS rule in Lurch.  All of the hooks were implemented and a test document successfully used a js CAS (Algebrite) to validate some simple propositions.
+
+* The implementation is in the routine `processCAS` in [this file](https://github.com/lurchmath/lde/blob/compact-validation-test/src/experimental/global-validation.js) in the Lurch experimental branch.
+* It successfully validates this test in Lurch.
+```
+{   
+    Declare prime or is 
+    23 is prime by CAS("isprime(23)")
+    91 is prime by CAS("isprime(91)")
+}
+```
+* Still to do is to create a function that creates the argument to the CAS from the proposition itself, e.g. to compute the CAS argument `"isprime(23)"` from the Lurch proposition `23 is prime`.
