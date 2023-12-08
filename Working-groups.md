@@ -138,3 +138,56 @@ breakout 3
 
 out here
 
+
+
+## Fri afternoon
+
+## Database of Databases
+
+- David Roe
+- Adam Towsley
+- Benjamin Hutz
+- Florian Rabe
+
+breakout 2
+
+## Database of visualizations
+
+- Nathan Carter
+- Tom Edgar
+- Wode "Nimo" Ni
+- Ken Monks
+
+breakout 5
+
+## Knowledge tracing
+
+- Oscar Levin
+- Jim Fowler
+- Emma Smith Zbarsky
+- Lynne Yengulalp
+- Eddie Fuller
+- Brandon Sisler
+
+breakout 4
+
+## Math in 2123ish
+
+- Havard Damm-Johnsen
+- David Farmer
+- Deyan Ginev
+- Robert Y. Lewis
+- Sam Schiavone
+- Kim Morrison
+
+out here
+
+## Provisional governance/organization
+
+- Katja Bercic
+- David Lowry-Duda
+- James Dabbs
+- Christelle Vincent
+- Steven Clontz
+
+breakout 3
