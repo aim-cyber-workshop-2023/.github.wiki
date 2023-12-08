@@ -57,6 +57,10 @@ https://gist.github.com/eszmw/cb909bcf5808d50aa68a9f3fabe4f7bd
 Here's the rest of the outcomes from the grading-conference with snake_case ids:
 https://github.com/CuratedCourses/standards/tree/master/scraped-outcomes
 
+Here is a list from Robert Talbert:
+https://gist.github.com/RobertTalbert/de9ed0f3bfbb8db168fdee30ccc42ecb
+
+
 IUSE DCL
 
 - 
