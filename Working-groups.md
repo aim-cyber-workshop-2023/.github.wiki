@@ -180,6 +180,8 @@ breakout 4
 - Sam Schiavone
 - Kim Morrison
 
+https://github.com/orgs/aim-cyber-workshop-2023/discussions/17
+
 out here
 
 ## Provisional governance/organization
