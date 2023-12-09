@@ -65,3 +65,84 @@ IUSE DCL
 
 - 
  https://www.nsf.gov/pubs/2024/nsf24026/nsf24026.jsp?WT.mc_ev=click&WT.mc_id=&utm_medium=email&utm_source=govdelivery
+
+Use cases
+•	New instructor/Novice instructor resource for course building
+•	Course Design
+•	Course Transfer Request Equivalency
+•	Tutor and TA for specific topic tracing
+•	Placement
+•	Just in time content support
+o	Instructor led
+o	Student led
+•	Specification-based grading
+•	Exploring/trying new pedagogies
+•	Material promotion (books, activities, other materials)
+•	Online homework system 
+•	Online/offline placement
+•	Educational research
+o	Knowledge tracing
+o	Standard learning objective use
+o	Content transfer/student retention of knowledge
+•	Cross-disciplinary knowledge
+•	Program assessment
+•	Cross-resource linking
+•	Professional Development 
+o	Preparing teaching assistants
+o	Support for ambitious teaching practices
+
+Sketch of UI
+
+•	‘google analytics’ for engaging with mathematical concepts
+•	As people work with topics, data is reported back (via javascript?) from knowl or other unit use tagged with framework
+
+•	Pretext people put content in book
+•	Pretext tech as reporting code that consolidates usage info using a common framework and in a common database
+•	Resource handoff recorded and used to foster additional resource sharing
+•	Computer ‘gamification’ to infer associations of concepts – played by experts for A/B testing
+•	A->B, B->A, A!<->B, A<->B
+•	Relational database to house framework: learning objectives and relationships, hierarchy, dependence, support, etc.
+o	Textbook is a lens/guide – can start from this
+o	Select Learning Outcomes,
+	Autogenerate dependencies
+	Autogenerate resources
+o	LO homepages
+o	Textbook ‘homepage’
+
+ 
+o	Tool homepage 
+	Matlab notebooks
+	Python? SciPy? Jupyter? Sage?
+
+ 
+
+
+
+Style Guide
+
+IDs
+•	Short
+•	Human readable
+•	Communicates subject area and skill/concept in some way
+•	verb_
+•	unique
+•	standard list of abbreviations (calc, deriv, sqrt, obj, mvt, etc.)
+
+LOs
+•	No gerunds
+•	Start with a verb
+o	David Farmer’s verbs
+•	No first person/no second person
+•	“The student will be able to…” should make sense with the LO text
+•	Stored with lowercase start
+•	Single phrase at most, no period end
+•	Assessable/measurable 
+
+
+Chapter/Module
+
+Course
+
+Keys
+•	UUID
+
