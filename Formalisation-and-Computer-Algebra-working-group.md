@@ -34,7 +34,7 @@ After implementation and verification, we want to be able to invoke the new algo
 
 As a separate example there is also now a implementation of a prototype for a CAS rule in Lurch.  All of the hooks were implemented and a test document successfully used a js CAS (Algebrite) to validate some simple propositions.
 
-* The implementation is in the routine `processCAS` in [this file](https://github.com/lurchmath/lde/blob/compact-validation-test/src/experimental/global-validation.js) in the Lurch experimental branch.
+* The implementation is in the routine `processCAS` in [this file](https://github.com/lurchmath/lde/blob/compact-validation-test/src/experimental/global-validation.js) and the routine `lc2algebrite` in [this file](https://github.com/lurchmath/lde/blob/compact-validation-test/src/experimental/parsing.js) in the Lurch experimental branch.
 * It successfully validates this test in Lurch.
 ```
 {   
