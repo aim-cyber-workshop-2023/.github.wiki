@@ -18,7 +18,7 @@
 
 ### Charge
 
-1. Finalize our organization's princples
+1. Maintain and uphold our organization's princples
 2. Coordinate upcoming events: JMM, CICM
 3. Propose future meetings of our community at e.g. ICERM
 4. Manage web presence, including Zulip, website, mailing list...
