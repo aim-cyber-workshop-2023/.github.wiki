@@ -121,7 +121,7 @@ IUSE DCL
 
 # Style Guide
 
-IDs
+### IDs
 -	Short
 -	Human readable
 -	Communicates subject area and skill/concept in some way
@@ -142,7 +142,7 @@ IDs
 
 ### Chapter/Module
 
-Course
+- Course
 
 ### Keys
 -	UUID
