@@ -81,15 +81,15 @@ Use cases
 -	Online homework system 
 -	Online/offline placement
 -	Educational research
---	Knowledge tracing
---	Standard learning objective use
---	Content transfer/student retention of knowledge
+ -	Knowledge tracing
+ -	Standard learning objective use
+ -	Content transfer/student retention of knowledge
 -	Cross-disciplinary knowledge
 -	Program assessment
 -	Cross-resource linking
 -	Professional Development 
---	Preparing teaching assistants
---	Support for ambitious teaching practices
+*  	Preparing teaching assistants
+* 	Support for ambitious teaching practices
 
 Sketch of UI
 
@@ -102,12 +102,15 @@ Sketch of UI
 -	Computer ‘gamification’ to infer associations of concepts – played by experts for A/B testing
 -	A->B, B->A, A!<->B, A<->B
 -	Relational database to house framework: learning objectives and relationships, hierarchy, dependence, support, etc.
---	Textbook is a lens/guide – can start from this
---	Select Learning Outcomes,
----	Autogenerate dependencies
----	Autogenerate resources
---	LO homepages
---	Textbook ‘homepage’
+-	Textbook is a lens/guide – can start from this
+-	Select Learning Outcomes,
+-	Autogenerate dependencies
+-	Autogenerate resources
+-	LO homepages
+<img width="234" alt="image" src="https://github.com/aim-cyber-workshop-2023/.github/assets/30291001/684d7bd9-0d73-457d-b159-33f797c2720c">
+
+-	Textbook ‘homepage’
+<img width="179" alt="image" src="https://github.com/aim-cyber-workshop-2023/.github/assets/30291001/b7fab22f-3fc1-46e0-8c54-b3b79dd5ca5f">
 
  
 --	Tool homepage 
