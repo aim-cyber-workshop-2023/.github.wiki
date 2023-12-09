@@ -38,7 +38,7 @@ As a separate example there is also now a implementation of a prototype for a CA
 * It successfully validates this test in Lurch.
 ```
 {   
-    Declare prime or is 
+    Declare prime is 
     23 is prime by CAS
     91 is prime by CAS
 }
