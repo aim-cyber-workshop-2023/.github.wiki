@@ -66,36 +66,35 @@ IUSE DCL
 - 
  https://www.nsf.gov/pubs/2024/nsf24026/nsf24026.jsp?WT.mc_ev=click&WT.mc_id=&utm_medium=email&utm_source=govdelivery
 
-Use cases
+# Use cases
 -	New instructor/Novice instructor resource for course building
 -	Course Design
 -	Course Transfer Request Equivalency
 -	Tutor and TA for specific topic tracing
 -	Placement
 -	Just in time content support
---	Instructor led
---	Student led
+-	Instructor led
+-	Student led
 -	Specification-based grading
 -	Exploring/trying new pedagogies
 -	Material promotion (books, activities, other materials)
 -	Online homework system 
 -	Online/offline placement
 -	Educational research
- -	Knowledge tracing
- -	Standard learning objective use
- -	Content transfer/student retention of knowledge
+     -	Knowledge tracing
+     -	Standard learning objective use
+     -	Content transfer/student retention of knowledge
 -	Cross-disciplinary knowledge
 -	Program assessment
 -	Cross-resource linking
 -	Professional Development 
-*  	Preparing teaching assistants
-* 	Support for ambitious teaching practices
+     - 	Preparing teaching assistants
+     - 	Support for ambitious teaching practices
 
-Sketch of UI
+# Sketch of UI
 
 -	‘google analytics’ for engaging with mathematical concepts
 -	As people work with topics, data is reported back (via javascript?) from knowl or other unit use tagged with framework
-
 -	Pretext people put content in book
 -	Pretext tech as reporting code that consolidates usage info using a common framework and in a common database
 -	Resource handoff recorded and used to foster additional resource sharing
@@ -104,24 +103,23 @@ Sketch of UI
 -	Relational database to house framework: learning objectives and relationships, hierarchy, dependence, support, etc.
 -	Textbook is a lens/guide – can start from this
 -	Select Learning Outcomes,
--	Autogenerate dependencies
--	Autogenerate resources
+     -	Autogenerate dependencies
+     -	Autogenerate resources
 -	LO homepages
 <img width="234" alt="image" src="https://github.com/aim-cyber-workshop-2023/.github/assets/30291001/684d7bd9-0d73-457d-b159-33f797c2720c">
 
 -	Textbook ‘homepage’
 <img width="179" alt="image" src="https://github.com/aim-cyber-workshop-2023/.github/assets/30291001/b7fab22f-3fc1-46e0-8c54-b3b79dd5ca5f">
 
- 
---	Tool homepage 
----	Matlab notebooks
----	Python? SciPy? Jupyter? Sage?
+-	Tool homepage 
+     -	Matlab notebooks
+     -	Python? SciPy? Jupyter? Sage?
 
  
 
 
 
-Style Guide
+# Style Guide
 
 IDs
 -	Short
@@ -130,10 +128,11 @@ IDs
 -	verb_
 -	unique
 -	standard list of abbreviations (calc, deriv, sqrt, obj, mvt, etc.)-
-LOs
+
+### LOs
 -	No gerunds
 -	Start with a verb
---	David Farmer’s verbs
+     -	David Farmer’s verbs
 -	No first person/no second person
 -	“The student will be able to…” should make sense with the LO text
 -	Stored with lowercase start
@@ -141,10 +140,10 @@ LOs
 -	Assessable/measurable 
 
 
-Chapter/Module
+### Chapter/Module
 
 Course
 
-Keys
-•	UUID
+### Keys
+-	UUID
 
