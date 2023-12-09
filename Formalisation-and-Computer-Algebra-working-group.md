@@ -39,8 +39,7 @@ As a separate example there is also now a implementation of a prototype for a CA
 ```
 {   
     Declare prime or is 
-    23 is prime by CAS("isprime(23)")
-    91 is prime by CAS("isprime(91)")
+    23 is prime by CAS
+    91 is prime by CAS
 }
 ```
-* Still to do is to create a function that creates the argument to the CAS from the proposition itself, e.g. to compute the CAS argument `"isprime(23)"` from the Lurch proposition `23 is prime`.
