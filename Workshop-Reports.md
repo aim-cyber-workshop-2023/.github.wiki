@@ -7,7 +7,7 @@ The group designed and partially implemented a new setup, making it as easy as p
 The group also produced an initial index of potential datasets that are included in papers and appendices on Arxiv.
 
 The catalog frontend is available at [mathbases.org](https://mathbases.org). 
-In addition to the catalog, Mathbases aims to provide resources for mathematicians interested in creating new mathematical databases. 
+In addition to the catalog, Mathbases aims to provide resources for mathematicians interested in creating new mathematical databases, and we are tracking progress using [github](https://github.com/MathBases/MathBases/issues). 
 
 
 ## Formal Math <--> CAS ##
