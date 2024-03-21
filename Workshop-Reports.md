@@ -12,17 +12,67 @@ In addition to the catalog, Mathbases aims to provide resources for mathematicia
 
 ## Formal Math <--> CAS ##
 
-[to be filled out...]
+This group looked at how formal math software and computer algebra systems
+could interact.
+For example, formal theorem provers, such as Lean, might benefit from fast
+computation from a CAS such as Sagemath, and later verify the result.
+Conversely, Sagemath might be able to verify the correctness of a result or an
+algorithm implementation.
+
+This group specifically looked into two examples.
+
+The first was to determine if a number $a$ was a primitive root mod a prime $p$
+in Lean, taking advantage of Sagemath's implementation of integer
+factorization.
+There is a demo, including running sage code from Lean and verifying the
+algorithm, at https://github.com/aim-cyber-workshop-2023/lean-sage/.
+
+The second was to incorporate the Algebrite CAS to validate simple propositions
+in the Lurch proof processor.
+They made a functional proof of concept.
+
+It was remarkable that two separate, working integrations were made over just a
+couple of days.
 
 
 ## Alignment Group ##
 
-[to be filled out...]
+This working group studied the general problem of recognizing the same/similar
+concepts across different pieces of mathematical literature, computer algebra
+systems, and technologies.
+
+Mathematics is a huge web of concepts, definitions and results, deeply interrelated.
+While learning to prove results is very hard and students need all the help
+they can get, learning concepts and how they relate to already known concepts
+is not so hard and even seasoned mathematicians could do with some help.
+Mathematics is very specialized at present and people learn on an ''as you
+need'' basis.
+
+Thus laying out basic concepts and results, a canon of mathematical ideas would
+be useful, relating these ideas using mathematical English is the way we
+propose doing it, using Wikidata/Wikipedia as a basic repository of concepts.
+Can we use NLP/AI to identify fundamental concepts from mathematical
+literature?
+
+During the workshop week, the group worked on concepts from linear algebra by
+aligning two open-source books. The goal is to cover, eventually, all areas of
+math, using open-source books and mathematical wikis already extant, but
+building ``bottom up'', specific areas.
+
 
 
 ## Databases of Visualizations ##
 
-[to be filled out...]
+This group looked at creating an online database of mathematical
+visualizations.
+They focused on diagrams, not ''data visualization'' or ''mathematical art''.
+The purpose is to see what diagrams are possible, how they were created,
+whether the tools to make them are usable, and whether the visualizations
+themselves are licensed for reuse --- and all in as easy a way as possible.
+Implicitly, this database could also encourage best practices by way of
+inclusion.
+
+By the end of the week, they built a proof-of-concept prototype.
 
 
 ## Onramps ##
@@ -32,7 +82,18 @@ In addition to the catalog, Mathbases aims to provide resources for mathematicia
 
 ## Knowledge Tracing ##
 
-[to be filled out...]
+This working group examined how to model a student's understanding as they
+interact with new material.
+Specifically, how can we improve our understanding of students' mastery of mathematical
+concepts through automated assessment?
+
+This is a known problem and there are existing tools that try to address this
+(namely ALEKS).
+The group began by identifying problems and successes in ALEKS.
+Some of the notes from this conversation can be read at
+https://github.com/aim-cyber-workshop-2023/.github/wiki/Dunking-on-~ALEKS~--(Knowledge-Tracing).
+The group also brainstormed what an ideal interface and process would look like.
+
 
 
 ## Lurching forward on Lurch
