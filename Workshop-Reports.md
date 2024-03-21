@@ -77,7 +77,16 @@ By the end of the week, they built a proof-of-concept prototype.
 
 ## Onramps ##
 
-[to be filled out...]
+This group examined what inspires new users to have successful experiences with
+new mathematical tools; further, how could the community of mathematical
+software users and developers facilitate positive experiences?
+
+This group met for two days and some of their notes can be read at https://github.com/aim-cyber-workshop-2023/.github/wiki/Notes-for-On-Ramps-Group.
+Much of the discussion centered around brainstorming aspects that drive new
+users to try new tools, anchors that negatively drag people back, and boons
+that propel people forward.
+
+The ideas from this group informed the **Community Values** group and the `code4math` governance group that met later.
 
 
 ## Knowledge Tracing ##
@@ -94,28 +103,51 @@ Some of the notes from this conversation can be read at
 https://github.com/aim-cyber-workshop-2023/.github/wiki/Dunking-on-~ALEKS~--(Knowledge-Tracing).
 The group also brainstormed what an ideal interface and process would look like.
 
-
-
-## Lurching forward on Lurch
-
-[to be filled out...]
-
-
 ## Community Values ##
 
-[to be filled out...]
+This group imagined what a central community that fosters mathematical
+cyberinfrastructure would look like.
+They noted that successful organizations have a guiding set of principles that
+informs decisions and behavior.
+What core *community values* should our community have?
+We decided on the following.
 
-
-## Education Proof Tech ##
-
-[to be filled out...]
-
+- We are a community of mathematics software developers and their
+  advocates, dedicated to the advancement and accessibility of mathematics.
+- We create, develop, and maintain digital products for mathematics
+  researchers, educators, and learners. These products include software,
+  datasets, documentation, and infrastructure.
+- Our community empowers this work by sharing knowledge and best practices.
+- We recognize and value this work as scholarly activity, and provide
+  artifacts of these efforts recognized by both academic and industry
+  stakeholders.
+- We ensure our products are accessible to everyone who needs them.
+- We provide opportunities for professional development at all career stages and particularly welcome and support new contributors.
+- Our community is open to everyone. We promote, encourage, and improve
+  diversity in our ecosystem by maintaining an inclusive environment that
+  treats all members equitably.
 
 ## Math in the Future ##
 
-[to be filled out...]
+This working group tried to identify what aspects of research can be improved
+with the technology we have today, and what might change in the near future?
+More broadly, can we identify a desirable future of math, and can we imagine
+the tools and processes to get us there?
+
+The major points of discussion can be read at https://github.com/orgs/aim-cyber-workshop-2023/discussions/17.
+We expect that this sort of discussion, and the topics we discussed, will be
+the source of important innovation for years to come.
+
 
 
 ## code4math, the organization and governance ##
 
-[to be filled out...]
+Building on the other activities and working groups from this workshop, on the
+last day a group met to discuss *creating* an organization that supports
+the community of people using and developing mathematical cyberinfrastructure.
+
+We call this community `code4math`, the **Consortium of Digital
+Ecosystems for Mathematics.**
+This community has a website, http://code4math.org/, a
+zulip chat server, and a steering council formed from participants at this
+workshop.
